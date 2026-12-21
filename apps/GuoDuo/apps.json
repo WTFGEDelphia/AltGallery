@@ -2,7 +2,7 @@
   "name": "GuoDuo",
   "subtitle": "GuoDuo AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for GuoDuo",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
   "website": "https://github.com/81199000/GuoDuo",
   "tintColor": "#EE3B45",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "81199000",
       "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
       "localizedDescription": "GuoDuo：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/play.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/search.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GuoDuo/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GuoDuo/images/play.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GuoDuo/images/search.webp"
       ],
       "tintColor": "#EE3B45",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "GuoDuo 1.3.2 is available.",
       "date": "2026-12-18T06:19:07Z",
       "tintColor": "#EE3B45",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GuoDuo/images/news.webp",
       "notify": true,
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.3.2"
     }

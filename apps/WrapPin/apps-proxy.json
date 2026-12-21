@@ -2,7 +2,7 @@
   "name": "WrapPin",
   "subtitle": "WrapPin AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for WrapPin",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
   "website": "https://github.com/suversal/WrapPin",
   "tintColor": "#0E254C",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "suversal",
       "subtitle": "本机虚拟定位与步行路线测试工具",
       "localizedDescription": "WrapPin 是 Sean Howarth 原项目 Roam Control 的非官方社区中文分支，可通过设备配对在 iPhone 上选择固定位置、模拟步行或驾车路线，并在停止时恢复真实位置。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/settings.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/privacy.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/images/settings.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/images/privacy.webp"
       ],
       "tintColor": "#1060F0",
       "category": "utilities",
@@ -41,7 +41,7 @@
       "caption": "WrapPin 1.0.29 is available.",
       "date": "2026-11-30T13:16:28Z",
       "tintColor": "#1060F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/WrapPin/images/news.webp",
       "notify": true,
       "url": "https://github.com/suversal/WrapPin/releases/tag/v1.0.29"
     }

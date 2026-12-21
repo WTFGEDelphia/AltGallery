@@ -2,7 +2,7 @@
   "name": "Apollo-Reborn",
   "subtitle": "Apollo-Reborn source with Liquid Glass patch",
   "description": "Apollo-Reborn source for AltStore Classic, SideStore, and Feather. Includes the full app bundle with Apollo-Reborn widgets, Liquid Glass support on iOS 26+, and bundled alternate icons. Not compatible with AltStore PAL.",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
   "website": "https://apolloreborn.app",
   "tintColor": "#F0542D",
   "apps": [
@@ -12,13 +12,13 @@
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
       "subtitle": "Apollo-Reborn build with Liquid Glass patch",
       "localizedDescription": "Apollo-Reborn is the community-maintained Apollo sideload build powered by the Apollo-Reborn tweak.\n\nIt restores custom API support, media fixes, uploads, inline media, translation, saved categories, Home Screen and Lock Screen widgets, Liquid Glass support on iOS 26+, and the rest of the project’s ongoing fixes and enhancements.\n\nThis full build includes Apollo’s working app extensions and Apollo-Reborn widgets. It is intended for AltStore Classic, SideStore, and Feather. Apollo-Reborn is not compatible with AltStore PAL.\n\nThis project is not affiliated with Apollo or Christian Selig.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/avatar-profile.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/settings.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/custom.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/recents.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/lg-icons.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/avatar-profile.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/settings.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/custom.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/recents.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/lg-icons.webp"
       ],
       "tintColor": "#6050F0",
       "category": "social",
@@ -42,7 +42,7 @@
       "caption": "Apollo for Reddit 4.2.1 is available.",
       "date": "2026-12-14T01:12:11Z",
       "tintColor": "#6050F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/news.webp",
       "notify": true,
       "url": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.2.1"
     }

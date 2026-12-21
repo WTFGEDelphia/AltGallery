@@ -2,7 +2,7 @@
   "name": "BCD",
   "subtitle": "BCD AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for BCD",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/icon.webp",
   "website": "https://github.com/thebcd69/bcd-games",
   "tintColor": "#90D0F0",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "thebcd69",
       "subtitle": "Windows games on iPhone and iPad",
       "localizedDescription": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in, powered by Wine, FEX and Metal via DXMT.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/images/library.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/images/settings.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/images/accounts.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/images/controllers.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/images/library.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/images/settings.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/images/accounts.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/images/controllers.webp"
       ],
       "tintColor": "#90D0F0",
       "category": "games",
@@ -41,7 +41,7 @@
       "caption": "BCD 0.1.1023 is available.",
       "date": "2026-12-19T12:40:38Z",
       "tintColor": "#90D0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BCD/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BCD/images/news.webp",
       "notify": true,
       "url": "https://github.com/thebcd69/bcd-games/releases/tag/v0.1.1023"
     }

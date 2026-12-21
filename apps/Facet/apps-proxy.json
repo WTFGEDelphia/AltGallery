@@ -2,7 +2,7 @@
   "name": "Facet",
   "subtitle": "Facet AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Facet",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Facet/icon.webp",
   "website": "https://github.com/huami1314/Facet",
   "tintColor": "#1C1C1E",
   "apps": [
@@ -12,7 +12,7 @@
       "developerName": "huamidev",
       "subtitle": "Customize Apple Wallet card faces, app icons and iOS system features",
       "localizedDescription": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Facet/icon.webp",
       "tintColor": "#1C1C1E",
       "category": "utilities",
       "versions": [
@@ -35,7 +35,7 @@
       "caption": "Facet 0.2.6 is available.",
       "date": "2026-12-20T17:15:54Z",
       "tintColor": "#1C1C1E",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Facet/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Facet/images/news.webp",
       "notify": true,
       "url": "https://github.com/huami1314/Facet/releases/tag/v0.2.6"
     }

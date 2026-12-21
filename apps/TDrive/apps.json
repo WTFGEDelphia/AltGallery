@@ -2,7 +2,7 @@
   "name": "TDrive",
   "subtitle": "TDrive AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for TDrive",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
   "website": "https://github.com/ndgthuan/tdrive",
   "tintColor": "#20A0E0",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "ndgthuan",
       "subtitle": "Turn your private Telegram storage into a cloud drive",
       "localizedDescription": "TDrive turns your private Telegram storage into a drive you can browse, search, preview, share and mount, with an AI assistant, automatic photo backup and client-side encryption. Requires Telegram API credentials from my.telegram.org.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
       ],
       "tintColor": "#20A0E0",
       "category": "utilities",
@@ -41,7 +41,7 @@
       "caption": "TDrive 3.1.9 is available.",
       "date": "2026-11-02T07:08:10Z",
       "tintColor": "#20A0E0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TDrive/images/news.webp",
       "notify": true,
       "url": "https://github.com/ndgthuan/tdrive/releases/tag/v3.1.9"
     }

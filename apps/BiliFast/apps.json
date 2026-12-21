@@ -2,7 +2,7 @@
   "name": "BiliFast",
   "subtitle": "BiliFast AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for BiliFast",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
   "website": "https://github.com/KaiC5504/BiliFast",
   "tintColor": "#FB7299",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "KaiC",
       "subtitle": "BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点",
       "localizedDescription": "从零写的 BiliBili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与BiliBili无关。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/video.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/landscape.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliFast/images/video.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliFast/images/landscape.webp"
       ],
       "tintColor": "#FB7299",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "BiliFast 1.6.2 is available.",
       "date": "2026-12-20T10:01:04Z",
       "tintColor": "#FB7299",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliFast/images/news.webp",
       "notify": true,
       "url": "https://github.com/KaiC5504/BiliFast/releases/tag/v1.6.2-1"
     }

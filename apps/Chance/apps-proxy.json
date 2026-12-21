@@ -2,7 +2,7 @@
   "name": "Chance",
   "subtitle": "Chance AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Chance",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Chance/icon.webp",
   "website": "https://github.com/moffatman/chan",
   "tintColor": "#497C4A",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "Callum Moffat",
       "subtitle": "Imageboard browser for iOS and Android",
       "localizedDescription": "Chance is an imageboard browser built with Flutter for iOS and Android, with features like multi-column layout, media gallery, saved threads, filters, and archive support.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Chance/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Chance/images/main.webp"
       ],
       "tintColor": "#497C4A",
       "category": "social",
@@ -38,7 +38,7 @@
       "caption": "Chance 1.2.9 is available.",
       "date": "2026-11-22T21:26:03Z",
       "tintColor": "#497C4A",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Chance/images/news.webp",
       "notify": true,
       "url": "https://github.com/moffatman/chan/releases/tag/v1.2.9+126-forked-engine"
     }

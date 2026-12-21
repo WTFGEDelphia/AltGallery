@@ -2,7 +2,7 @@
   "name": "BiliSail",
   "subtitle": "BiliSail AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for BiliSail",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
   "website": "https://github.com/CKopoer/BiliSail",
   "tintColor": "#F06080",
   "apps": [
@@ -12,10 +12,10 @@
       "developerName": "CKopoer",
       "subtitle": "专注观看体验的跨平台 BiliBili 第三方客户端",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
       ],
       "tintColor": "#F06080",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "BiliSail 1.3.4 is available.",
       "date": "2026-12-20T03:23:21Z",
       "tintColor": "#F06080",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSail/images/news.webp",
       "notify": true,
       "url": "https://github.com/CKopoer/BiliSail/releases/tag/v1.3.4+0"
     }

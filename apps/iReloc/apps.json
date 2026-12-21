@@ -2,7 +2,7 @@
   "name": "iReloc",
   "subtitle": "iReloc AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for iReloc",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
   "website": "https://ireloc.com",
   "tintColor": "#007AFF",
   "apps": [
@@ -12,7 +12,7 @@
       "developerName": "copymuse",
       "subtitle": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具",
       "localizedDescription": "iReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用，通过系统 CoreAccessories 创建虚拟外设并以标准 GPS 配件身份注入实时坐标。无需实体外设、电脑、VPN 或 Wi-Fi，可在蜂窝网络下独立运行。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
       "tintColor": "#007AFF",
       "category": "utilities",
       "versions": [
@@ -35,7 +35,7 @@
       "caption": "iReloc 1.1.0 is available.",
       "date": "2026-12-10T12:20:10Z",
       "tintColor": "#007AFF",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iReloc/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iReloc/images/news.webp",
       "notify": true,
       "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0"
     }

@@ -2,7 +2,7 @@
   "name": "NusaNX",
   "subtitle": "NusaNX AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for NusaNX",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
   "website": "https://github.com/optimalabsistem/NusaNX",
   "tintColor": "#00C2FF",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "optimalabsistem",
       "subtitle": "Convert Switch game containers into native iOS/iPadOS apps on device",
       "localizedDescription": "Transforms legal Nintendo Switch game containers (.nsp/.xci) into standalone native iOS/iPadOS apps directly on-device — ARM64 game code runs natively while Switch NVN/OpenGL shaders are translated to Apple Metal. Requires an M1 iPad or A17 Pro iPhone with iOS/iPadOS 26 or newer.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
       ],
       "tintColor": "#00C2FF",
       "category": "games",
@@ -38,7 +38,7 @@
       "caption": "NusaNX NusaNX-0.4 is available.",
       "date": "2026-12-13T03:28:35Z",
       "tintColor": "#00C2FF",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NusaNX/images/news.webp",
       "notify": true,
       "url": "https://github.com/optimalabsistem/NusaNX/releases/tag/NusaNX-0.4"
     }

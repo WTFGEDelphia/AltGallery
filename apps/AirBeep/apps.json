@@ -2,7 +2,7 @@
   "name": "AirBeep",
   "subtitle": "AirBeep AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for AirBeep",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
   "website": "https://github.com/LinkPass888/AirBeep",
   "tintColor": "#1080F0",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "LinkPass888",
       "subtitle": "Silence iOS call-recording disclosure tones",
       "localizedDescription": "An iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time. Requires iOS 18.1+.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirBeep/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirBeep/images/main.webp"
       ],
       "tintColor": "#1080F0",
       "category": "utilities",
@@ -38,7 +38,7 @@
       "caption": "AirBeep 3.0.8 is available.",
       "date": "2026-12-15T01:37:36Z",
       "tintColor": "#1080F0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirBeep/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirBeep/images/news.webp",
       "notify": true,
       "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.8"
     }

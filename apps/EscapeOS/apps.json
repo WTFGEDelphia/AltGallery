@@ -2,7 +2,7 @@
   "name": "EscapeOS",
   "subtitle": "EscapeOS AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for EscapeOS",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
   "website": "https://github.com/pwnapplehat/EscapeOS",
   "tintColor": "#3AA39D",
   "apps": [
@@ -12,10 +12,10 @@
       "developerName": "pwnapplehat",
       "subtitle": "On-device file browser and backup tool for another app's Data container",
       "localizedDescription": "Browse, edit, back up and restore another app's Data container on device: Documents, Library and tmp, file copy and compress/extract (zip, 7z, tar, gz, bz2, xz, lz4, lzma, deb), SQLite viewing, and SHA-256 manifests on every backup. No jailbreak, no Keychain. Requires iOS 26.0 or later, LocalDevVPN and a pairing file placed by iPASide.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/EscapeOS/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/pair.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/settings.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/EscapeOS/images/pair.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/EscapeOS/images/settings.webp"
       ],
       "tintColor": "#3AA39D",
       "category": "utilities",
@@ -39,7 +39,7 @@
       "caption": "EscapeOS 0.3.2 is available.",
       "date": "2026-11-11T14:19:37Z",
       "tintColor": "#3AA39D",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EscapeOS/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/EscapeOS/images/news.webp",
       "notify": true,
       "url": "https://github.com/pwnapplehat/EscapeOS/releases/tag/v0.3.2"
     }

@@ -2,7 +2,7 @@
   "name": "iDeck",
   "subtitle": "iDeck AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for iDeck",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
   "website": "https://github.com/kuscholar/iDeck",
   "tintColor": "#50D0F0",
   "apps": [
@@ -12,10 +12,10 @@
       "developerName": "kuscholar",
       "subtitle": "Steam Big Picture on iPhone and iPad",
       "localizedDescription": "Run Valve’s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. Experimental; requires iOS 26+, JIT, and user-provided Steam files.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/configuration.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/steam-home.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iDeck/images/configuration.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iDeck/images/steam-home.webp"
       ],
       "tintColor": "#50D0F0",
       "category": "games",
@@ -40,7 +40,7 @@
       "caption": "iDeck 0.1.3 is available.",
       "date": "2026-11-06T05:45:57Z",
       "tintColor": "#50D0F0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iDeck/images/news.webp",
       "notify": true,
       "url": "https://github.com/kuscholar/iDeck/releases/tag/v0.1.3-alpha.6"
     }

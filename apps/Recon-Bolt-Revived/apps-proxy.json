@@ -2,7 +2,7 @@
   "name": "Recon Bolt Revived",
   "subtitle": "Recon Bolt Revived AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Recon Bolt Revived",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
   "website": "https://github.com/TMaume/Recon-Bolt-Revived",
   "tintColor": "#1D8BFF",
   "apps": [
@@ -12,13 +12,13 @@
       "developerName": "TMaume",
       "subtitle": "Open-source Valorant companion for iOS",
       "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
       ],
       "tintColor": "#1D8BFF",
       "category": "utilities",
@@ -42,7 +42,7 @@
       "caption": "Recon Bolt Revived 2.6 is available.",
       "date": "2026-12-15T00:56:58Z",
       "tintColor": "#1D8BFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/news.webp",
       "notify": true,
       "url": "https://github.com/TMaume/Recon-Bolt-Revived/releases/tag/v2.6"
     }

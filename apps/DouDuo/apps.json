@@ -2,7 +2,7 @@
   "name": "DouDuo",
   "subtitle": "DouDuo AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for DouDuo",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
   "website": "https://github.com/81199000/DouDuo",
   "tintColor": "#FE2C55",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "81199000",
       "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
       "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
       ],
       "tintColor": "#FE2C55",
       "category": "social",
@@ -38,7 +38,7 @@
       "caption": "DouDuo 3.1.0 is available.",
       "date": "2026-12-20T07:19:57Z",
       "tintColor": "#FE2C55",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/DouDuo/images/news.webp",
       "notify": true,
       "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.0"
     }

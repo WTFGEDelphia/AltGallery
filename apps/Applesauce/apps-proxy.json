@@ -2,7 +2,7 @@
   "name": "Applesauce",
   "subtitle": "Applesauce AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Applesauce",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
   "website": "https://github.com/0xjohnnydev/Applesauce",
   "tintColor": "#F01F14",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "Unofficial iOS port contributors",
       "subtitle": "A playful emulator for iOS",
       "localizedDescription": "Plays supported 32-bit iPhone games on modern devices, carrying both the HyperHLE v1.0.6 and touchHLE 0.2.3 emulator cores so you can pick which one runs each game. An unaffiliated fork, endorsed by neither project. JIT must be enabled for each new app process. No games are included.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Applesauce/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/library-games.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/settings.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/about.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Applesauce/images/library-games.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Applesauce/images/settings.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Applesauce/images/about.webp"
       ],
       "tintColor": "#F01F14",
       "category": "games",
@@ -40,7 +40,7 @@
       "caption": "Applesauce 0.4.2 is available.",
       "date": "2026-08-15T23:21:28Z",
       "tintColor": "#F01F14",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Applesauce/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Applesauce/images/news.webp",
       "notify": true,
       "url": "https://github.com/0xjohnnydev/Applesauce/releases/tag/ios-v0.4.2"
     }

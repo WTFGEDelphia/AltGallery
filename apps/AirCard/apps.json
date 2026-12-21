@@ -2,7 +2,7 @@
   "name": "AirCard-iOS",
   "subtitle": "AirCard-iOS AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for AirCard-iOS",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
   "website": "https://github.com/Mak5er/AirCard-iOS",
   "tintColor": "#5020E0",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "Mak5er",
       "subtitle": "Apple Wallet card skins, passcode themes and wallpapers",
       "localizedDescription": "Customize Apple Wallet card artwork, lock screen passcode dialers and PosterBoard wallpapers directly on device, without a jailbreak. Requires iOS 27 or newer, LocalDevVPN running in loopback mode, and Developer Mode pairing.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirCard/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/wallpapers.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirCard/images/wallet.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirCard/images/pairing.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirCard/images/wallpapers.webp"
       ],
       "tintColor": "#5020E0",
       "category": "lifestyle",
@@ -40,7 +40,7 @@
       "caption": "AirCard-iOS 1.3.2 is available.",
       "date": "2026-10-04T12:22:53Z",
       "tintColor": "#5020E0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AirCard/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AirCard/images/news.webp",
       "notify": true,
       "url": "https://github.com/Mak5er/AirCard-iOS/releases/tag/v1.3.2"
     }

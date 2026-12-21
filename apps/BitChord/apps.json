@@ -2,7 +2,7 @@
   "name": "BitChord",
   "subtitle": "BitChord AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for BitChord",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
   "website": "https://github.com/maanya145/BitChord-iOS",
   "tintColor": "#E05060",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "Hero154",
       "subtitle": "Open-source YouTube Music client for iPhone and iPad",
       "localizedDescription": "A native SwiftUI port of BitChord for Android. Search, browse and play the YouTube Music catalogue, with synced lyrics from a dozen providers, downloads, crossfade, Automix, SMB and WebDAV libraries, Last.fm scrobbling and Listen Together. Requires iOS 17 or later.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BitChord/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/images/explore.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/images/library.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BitChord/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BitChord/images/explore.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BitChord/images/library.webp"
       ],
       "tintColor": "#E05060",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "BitChord 1.3 is available.",
       "date": "2026-12-18T00:13:37Z",
       "tintColor": "#E05060",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BitChord/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BitChord/images/news.webp",
       "notify": true,
       "url": "https://github.com/maanya145/BitChord-iOS/releases/tag/v1.3"
     }

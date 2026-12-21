@@ -2,7 +2,7 @@
   "name": "Cloudn",
   "subtitle": "Cloudn AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Cloudn",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
   "website": "https://github.com/mengangs/Cloudn",
   "tintColor": "#B4532F",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "mengangs",
       "subtitle": "网盘分享与短视频高速解析下载",
       "localizedDescription": "粘贴分享链接，浏览并高速下载网盘文件与短视频，所有解析在手机本地完成，无服务器不收集数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Cloudn/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/analysis.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/download.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/my.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Cloudn/images/analysis.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Cloudn/images/download.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Cloudn/images/my.webp"
       ],
       "tintColor": "#B4532F",
       "category": "utilities",
@@ -40,7 +40,7 @@
       "caption": "Cloudn 1.4.2 is available.",
       "date": "2026-11-14T07:41:19Z",
       "tintColor": "#B4532F",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cloudn/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Cloudn/images/news.webp",
       "notify": true,
       "url": "https://github.com/mengangs/Cloudn/releases/tag/v1.4.2"
     }

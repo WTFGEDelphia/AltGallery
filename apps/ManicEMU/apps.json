@@ -2,7 +2,7 @@
   "name": "ManicEMU",
   "subtitle": "ManicEMU AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for ManicEMU",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
   "website": "https://github.com/Manic-EMU/ManicEMU",
   "tintColor": "#F0F0A0",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "Manic EMU Development Team",
       "subtitle": "All-in-one retro game emulator for iOS",
       "localizedDescription": "All-in-one retro game emulator for iOS, bringing console, arcade, computer, and mobile Java systems into one clean app with saves, cheats, custom skins, RetroAchievements, and more.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ManicEMU/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/achievements.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ManicEMU/images/library.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ManicEMU/images/achievements.webp"
       ],
       "tintColor": "#F0F0A0",
       "category": "games",
@@ -40,7 +40,7 @@
       "caption": "ManicEMU 2.1.0 is available.",
       "date": "2026-12-16T01:25:41Z",
       "tintColor": "#F0F0A0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ManicEMU/images/news.webp",
       "notify": true,
       "url": "https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.0"
     }

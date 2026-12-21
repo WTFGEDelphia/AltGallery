@@ -2,7 +2,7 @@
   "name": "Open Screen Sharing",
   "subtitle": "Open Screen Sharing AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Open Screen Sharing",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
   "website": "https://github.com/nekohasekai/open-screen-sharing",
   "tintColor": "#39464D",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "nekohasekai",
       "subtitle": "Remote desktop client optimized for Mac screen sharing",
       "localizedDescription": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
       ],
       "tintColor": "#39464D",
       "category": "utilities",
@@ -38,7 +38,7 @@
       "caption": "Open Screen Sharing 1.1.0 is available.",
       "date": "2026-12-13T16:22:29Z",
       "tintColor": "#39464D",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/news.webp",
       "notify": true,
       "url": "https://github.com/nekohasekai/open-screen-sharing/releases/tag/v1.1.0"
     }

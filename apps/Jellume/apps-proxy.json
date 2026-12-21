@@ -2,7 +2,7 @@
   "name": "Jellume",
   "subtitle": "Jellume AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Jellume",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
   "website": "https://github.com/eater-altria/Jellume",
   "tintColor": "#D0E0F0",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "Altria",
       "subtitle": "Jellyfin 和 Emby 媒体库客户端",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
       ],
       "tintColor": "#D0E0F0",
       "category": "entertainment",
@@ -41,7 +41,7 @@
       "caption": "Jellume 1.30.1 is available.",
       "date": "2026-12-19T13:23:40Z",
       "tintColor": "#D0E0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
       "notify": true,
       "url": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.30.1+157-gcb0ba2691577"
     }

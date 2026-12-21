@@ -2,7 +2,7 @@
   "name": "Orca",
   "subtitle": "Orca AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Orca",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Orca/icon.webp",
   "website": "https://github.com/huami1314/orca-ios",
   "tintColor": "#151619",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "huami1314",
       "subtitle": "iPhone client for Orca, the agent development environment",
       "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Orca/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
       ],
       "tintColor": "#151619",
       "category": "developer",
@@ -40,7 +40,7 @@
       "caption": "Orca 0.1.10 is available.",
       "date": "2026-12-08T17:12:32Z",
       "tintColor": "#151619",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Orca/images/news.webp",
       "notify": true,
       "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.1.10"
     }

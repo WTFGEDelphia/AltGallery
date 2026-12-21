@@ -2,7 +2,7 @@
   "name": "ZFeed",
   "subtitle": "ZFeed AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for ZFeed",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
   "website": "https://github.com/mcxen/ZFeed",
   "tintColor": "#F97316",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "mcxen",
       "subtitle": "轻量、纯净的多源 RSS 阅读器",
       "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
       ],
       "tintColor": "#F97316",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "ZFeed 0.0.5 is available.",
       "date": "2026-12-16T04:31:00Z",
       "tintColor": "#F97316",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/ZFeed/images/news.webp",
       "notify": true,
       "url": "https://github.com/mcxen/ZFeed/releases/tag/v0.0.5"
     }

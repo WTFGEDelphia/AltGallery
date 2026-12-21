@@ -2,7 +2,7 @@
   "name": "Silverphase",
   "subtitle": "Silverphase AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Silverphase",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
   "website": "https://github.com/akinal5765-byte/Silverphase",
   "tintColor": "#E08030",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "akinal5765-byte",
       "subtitle": "面向 iPhone 与 iPad 的原生胶片与印相模拟器",
       "localizedDescription": "一张照片要经历相机输入、胶片、显影、放印与扫描。选好胶片与相纸，再用曝光、显影反差、滤镜与画幅尺寸塑造影像，颗粒、光晕与片边都在同一条成像管线中生成。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/canvas.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/panel.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/materials.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Silverphase/images/canvas.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Silverphase/images/panel.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Silverphase/images/materials.webp"
       ],
       "tintColor": "#E08030",
       "category": "photo-video",
@@ -40,7 +40,7 @@
       "caption": "Silverphase 1.1.1 is available.",
       "date": "2026-11-02T16:14:09Z",
       "tintColor": "#E08030",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Silverphase/images/news.webp",
       "notify": true,
       "url": "https://github.com/akinal5765-byte/Silverphase/releases/tag/v1.1.1"
     }

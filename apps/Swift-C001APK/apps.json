@@ -2,7 +2,7 @@
   "name": "Swift C001APK",
   "subtitle": "Swift C001APK AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Swift C001APK",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
   "website": "https://github.com/AsrielXuwu/swift-c001apk",
   "tintColor": "#0FC060",
   "apps": [
@@ -12,14 +12,14 @@
       "developerName": "AsrielXuwu",
       "subtitle": "原生 iOS SwiftUI 酷安客户端",
       "localizedDescription": "原生 SwiftUI 开发的第三方酷安客户端，支持 Liquid Glass 液态玻璃界面、实况/HDR 图片、私信、收藏夹同步与关键词过滤。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/partition.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/favorites.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/profile.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed-detail.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/partition.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/favorites.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/profile.webp"
       ],
       "tintColor": "#0FC060",
       "category": "social",
@@ -43,7 +43,7 @@
       "caption": "Swift C001APK 2.5.2 is available.",
       "date": "2026-12-12T09:51:33Z",
       "tintColor": "#0FC060",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Swift-C001APK/images/news.webp",
       "notify": true,
       "url": "https://github.com/AsrielXuwu/swift-c001apk/releases/tag/v2.5.2"
     }

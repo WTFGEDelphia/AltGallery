@@ -2,7 +2,7 @@
   "name": "GestaltX",
   "subtitle": "GestaltX AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for GestaltX",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
   "website": "https://github.com/huamidev/GestaltX",
   "tintColor": "#007AFF",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "huamidev",
       "subtitle": "MobileGestalt editor for iOS 27 with region-code tweaks and presets",
       "localizedDescription": "A MobileGestalt editor for iOS 27.x with region-code and sales-region tweaks, device presets, backups, and a typed field editor. Powered by worse_query; requires iOS 27 for on-device MobileGestalt access and a common App Group when re-signing.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
       ],
       "tintColor": "#007AFF",
       "category": "utilities",
@@ -38,7 +38,7 @@
       "caption": "GestaltX 1.1.1 is available.",
       "date": "2026-11-13T16:46:05Z",
       "tintColor": "#007AFF",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/GestaltX/images/news.webp",
       "notify": true,
       "url": "https://github.com/huamidev/GestaltX/releases/tag/v1.1.1"
     }

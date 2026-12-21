@@ -2,7 +2,7 @@
   "name": "PiliNara",
   "subtitle": "PiliNara AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for PiliNara",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
   "website": "https://github.com/Starfallan/PiliNara",
   "tintColor": "#50B070",
   "apps": [
@@ -12,14 +12,14 @@
       "developerName": "Starfallan",
       "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
       "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/dynamic.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/member.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/search.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/dynamic.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/member.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/search.webp"
       ],
       "tintColor": "#50B070",
       "category": "entertainment",
@@ -44,7 +44,7 @@
       "caption": "PiliNara 2.2.1 is available.",
       "date": "2026-12-09T05:20:14Z",
       "tintColor": "#50B070",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PiliNara/images/news.webp",
       "notify": true,
       "url": "https://github.com/Starfallan/PiliNara/releases/tag/2.2.1"
     }

@@ -2,7 +2,7 @@
   "name": "iBuilder",
   "subtitle": "iBuilder AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for iBuilder",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
   "website": "https://github.com/Absenti/iBuilder",
   "tintColor": "#EFB15A",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "Absenti",
       "subtitle": "Switch games, built on your iPhone",
       "localizedDescription": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game.\n\nNo game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/build.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/settings.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iBuilder/images/library.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iBuilder/images/build.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iBuilder/images/settings.webp"
       ],
       "tintColor": "#EFB15A",
       "category": "games",
@@ -40,7 +40,7 @@
       "caption": "iBuilder 0.2.6 is available.",
       "date": "2026-12-18T12:34:56Z",
       "tintColor": "#EFB15A",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
       "notify": true,
       "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.6"
     }

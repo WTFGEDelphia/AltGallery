@@ -2,7 +2,7 @@
   "name": "NeoFreeBird",
   "subtitle": "NeoFreeBird AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for NeoFreeBird",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
   "website": "https://github.com/NeoFreeBird/app",
   "tintColor": "#1DA1F2",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "NeoFreeBird",
       "subtitle": "Modified Twitter with classic branding and QoL tweaks",
       "localizedDescription": "NeoFreeBird is a modified Twitter app with classic branding reverts, BHTwitter, and other quality-of-life modifications. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline4.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline5.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline1.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline4.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline5.webp"
       ],
       "tintColor": "#1DA1F2",
       "category": "social",
@@ -41,7 +41,7 @@
       "caption": "NeoFreeBird 12.53 is available.",
       "date": "2026-12-17T18:54:31Z",
       "tintColor": "#1DA1F2",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/NeoFreeBird/images/news.webp",
       "notify": true,
       "url": "https://github.com/NeoFreeBird/app/releases/tag/v6.12.0"
     }

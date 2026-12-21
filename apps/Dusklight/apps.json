@@ -2,7 +2,7 @@
   "name": "Dusklight",
   "subtitle": "Dusklight AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Dusklight",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
   "website": "https://github.com/TwilitRealm/dusklight",
   "tintColor": "#C4901E",
   "apps": [
@@ -12,10 +12,10 @@
       "developerName": "Twilit Realm",
       "subtitle": "A native port of a classic adventure",
       "localizedDescription": "Dusklight brings a classic adventure natively to the iPhone and iPad with modern rendering, flexible controls and quality-of-life options. You must provide a dump of your own copy of the original game to play.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Dusklight/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-01.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-02.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-01.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Dusklight/images/screenshot-02.webp"
       ],
       "tintColor": "#C4901E",
       "category": "games",
@@ -39,7 +39,7 @@
       "caption": "Dusklight 2.0.4 is available.",
       "date": "2026-12-18T00:11:13Z",
       "tintColor": "#C4901E",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dusklight/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Dusklight/images/news.webp",
       "notify": true,
       "url": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4"
     }

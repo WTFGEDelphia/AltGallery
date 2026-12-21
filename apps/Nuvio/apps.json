@@ -2,7 +2,7 @@
   "name": "Nuvio",
   "subtitle": "Nuvio AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Nuvio",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
   "website": "https://github.com/NuvioMedia/NuvioMobile",
   "tintColor": "#1E88E5",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "NuvioMedia",
       "subtitle": "Open-source media client for your own sources",
       "localizedDescription": "A free, open-source media app that turns your own sources into a library with artwork, ratings, subtitles and your place saved on every screen. Built with Kotlin Multiplatform and Compose Multiplatform; requires iOS 16.1 or later.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Nuvio/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/images/main.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Nuvio/images/main.webp"
       ],
       "tintColor": "#1E88E5",
       "category": "entertainment",
@@ -38,7 +38,7 @@
       "caption": "Nuvio 1.0.1 is available.",
       "date": "2026-11-21T14:50:47Z",
       "tintColor": "#1E88E5",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Nuvio/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Nuvio/images/news.webp",
       "notify": true,
       "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1"
     }

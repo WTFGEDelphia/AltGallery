@@ -2,7 +2,7 @@
   "name": "Stats",
   "subtitle": "Stats AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Stats",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Stats/icon.webp",
   "website": "https://github.com/ishtiaq156/stats",
   "tintColor": "#2090F0",
   "apps": [
@@ -12,9 +12,9 @@
       "developerName": "ishtiaq156",
       "subtitle": "Your Mac's activity, at a glance",
       "localizedDescription": "View your Mac's system activity on iPhone over a local encrypted connection. A native, local-first system monitor with a lightweight Mac companion and a mobile dashboard.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Stats/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/images/link.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Stats/images/link.webp"
       ],
       "tintColor": "#2090F0",
       "category": "utilities",
@@ -38,7 +38,7 @@
       "caption": "Stats 0.3.18 is available.",
       "date": "2026-11-18T02:58:26Z",
       "tintColor": "#2090F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Stats/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Stats/images/news.webp",
       "notify": true,
       "url": "https://github.com/ishtiaq156/stats/releases/tag/v0.3.27"
     }

@@ -2,7 +2,7 @@
   "name": "SideStore",
   "subtitle": "SideStore AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for SideStore",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
   "website": "https://github.com/SideStore/SideStore",
   "tintColor": "#A405FA",
   "apps": [
@@ -12,10 +12,10 @@
       "developerName": "SideStore Team",
       "subtitle": "Untethered alternative app store for iOS",
       "localizedDescription": "SideStore is an untethered, community-driven alternative app store for non-jailbroken iOS devices. It resigns and installs .ipa files with your personal Apple ID and refreshes them in the background, so sideloading no longer requires AltServer.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
       ],
       "tintColor": "#A405FA",
       "category": "utilities",
@@ -39,7 +39,7 @@
       "caption": "SideStore 0.7.0-20261027.1507+cd260851 is available.",
       "date": "2026-10-27T04:19:42Z",
       "tintColor": "#A405FA",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/SideStore/images/news.webp",
       "notify": true,
       "url": "https://github.com/SideStore/SideStore/releases/tag/nightly"
     }

@@ -2,7 +2,7 @@
   "name": "AniBaka",
   "subtitle": "AniBaka AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for AniBaka",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
   "website": "https://github.com/AniBakaBaka/AniBaka",
   "tintColor": "#60B0F0",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "AniBakaBaka",
       "subtitle": "跨平台番剧聚合、媒体播放与弹幕客户端",
       "localizedDescription": "AniBaka 是一个基于 Flutter 的跨平台番剧聚合与媒体播放客户端，支持多番剧源、弹幕、字幕、离线缓存与本地媒体库，并提供动漫实时超分辨率画质增强。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniBaka/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/player.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniBaka/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniBaka/images/detail.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniBaka/images/player.webp"
       ],
       "tintColor": "#60B0F0",
       "category": "entertainment",
@@ -41,7 +41,7 @@
       "caption": "AniBaka 5.3.0 is available.",
       "date": "2026-12-12T12:32:00Z",
       "tintColor": "#60B0F0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AniBaka/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniBaka/images/news.webp",
       "notify": true,
       "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.3.0+261211"
     }

@@ -2,7 +2,7 @@
   "name": "Fladder",
   "subtitle": "Fladder AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Fladder",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
   "website": "https://github.com/DonutWare/Fladder",
   "tintColor": "#E05040",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "DonutWare",
       "subtitle": "A cross-platform Jellyfin frontend built on Flutter",
       "localizedDescription": "A cross-platform Jellyfin frontend built on top of Flutter, for iOS. Stream or sync media locally, switch between multiple servers and profiles, and download items with their progress kept in sync.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Dashboard.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Details.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/Player.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/images/Dashboard.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/images/Details.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/images/Library.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/images/Player.webp"
       ],
       "tintColor": "#E05040",
       "category": "entertainment",
@@ -41,7 +41,7 @@
       "caption": "Fladder 0.12.1 is available.",
       "date": "2026-11-20T18:51:46Z",
       "tintColor": "#E05040",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Fladder/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Fladder/images/news.webp",
       "notify": true,
       "url": "https://github.com/DonutWare/Fladder/releases/tag/v0.12.1"
     }

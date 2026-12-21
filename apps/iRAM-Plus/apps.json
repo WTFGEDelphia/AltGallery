@@ -2,7 +2,7 @@
   "name": "iRAM+",
   "subtitle": "iRAM+ AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for iRAM+",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
   "website": "https://github.com/NexSideloading/iRAM-Plus",
   "tintColor": "#64BE7E",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "NexSideloading",
       "subtitle": "Enable Increased Memory Limit for sideloaded apps on device",
       "localizedDescription": "Grant sideloaded apps the Increased Memory Limit and Extended Virtual Addressing entitlements directly on device: sign in with the Apple Account that signed them, pick an app and add the entitlement, then reinstall it. Works only with apps signed by an Apple account, not with enterprise certificates.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/start.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/app.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/settings.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iRAM-Plus/images/start.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iRAM-Plus/images/app.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iRAM-Plus/images/settings.webp"
       ],
       "tintColor": "#64BE7E",
       "category": "utilities",
@@ -40,7 +40,7 @@
       "caption": "iRAM+ 1.3.2 is available.",
       "date": "2026-12-16T03:06:50Z",
       "tintColor": "#64BE7E",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iRAM-Plus/images/news.webp",
       "notify": true,
       "url": "https://github.com/NexSideloading/iRAM-Plus/releases/tag/v1.3.2"
     }

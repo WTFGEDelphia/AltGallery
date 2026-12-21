@@ -2,7 +2,7 @@
   "name": "BiliSponsorBlock",
   "subtitle": "BiliSponsorBlock AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for BiliSponsorBlock",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
   "website": "https://github.com/lcmovie/BiliSponsorBlock-ios",
   "tintColor": "#FB7299",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "lcmovie",
       "subtitle": "官方BiliBili iOS App 的 SponsorBlock 空降助手插件",
       "localizedDescription": "适用于官方BiliBili iOS App 的空降助手插件，通过注入 dylib 的方式提供 SponsorBlock 片段识别、提示与自动跳过功能。可分别为赞助、自我推广、互动提醒、片头片尾、离题等片段分类设置处理方式，并在播放器进度条上以分类颜色标记片段。借助 BiliBiliSponsorBlock 项目获取空降片段数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSponsorBlock/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-1.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-2.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-3.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-1.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-2.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/preview-3.webp"
       ],
       "tintColor": "#FB7299",
       "category": "utilities",
@@ -40,7 +40,7 @@
       "caption": "BiliSponsorBlock 9.10.0 is available.",
       "date": "2026-10-19T07:09:39Z",
       "tintColor": "#FB7299",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSponsorBlock/images/news.webp",
       "notify": true,
       "url": "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/tag/v2.0.0"
     }

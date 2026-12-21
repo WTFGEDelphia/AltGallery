@@ -2,7 +2,7 @@
   "name": "小浣熊阅读",
   "subtitle": "小浣熊阅读 AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for 小浣熊阅读",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
   "website": "https://github.com/Aminark/legado-ios",
   "tintColor": "#315C50",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "Aminark",
       "subtitle": "搜书快一点，读书舒服一点",
       "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
       ],
       "tintColor": "#315C50",
       "category": "utilities",
@@ -41,7 +41,7 @@
       "caption": "小浣熊阅读 0.1.26 is available.",
       "date": "2026-12-18T03:51:55Z",
       "tintColor": "#315C50",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/images/news.webp",
       "notify": true,
       "url": "https://github.com/Aminark/legado-ios/releases/tag/v0.1.26"
     }

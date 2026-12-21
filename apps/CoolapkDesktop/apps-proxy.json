@@ -2,7 +2,7 @@
   "name": "CoolapkDesktop",
   "subtitle": "CoolapkDesktop AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for CoolapkDesktop",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
   "website": "https://github.com/coolapk-desktop/coolapk-desktop",
   "tintColor": "#24C8DB",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "coolapk-desktop",
       "subtitle": "非官方酷安第三方客户端",
       "localizedDescription": "基于 Tauri 2、Vue 3 和 Rust 的非官方酷安第三方客户端，支持浏览动态、搜索、收藏、私信等功能。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/comment.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/doscovery.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/home.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/comment.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/doscovery.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/home.webp"
       ],
       "tintColor": "#24C8DB",
       "category": "social",
@@ -40,7 +40,7 @@
       "caption": "CoolapkDesktop 1.51.2 is available.",
       "date": "2026-12-12T03:08:55Z",
       "tintColor": "#24C8DB",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/news.webp",
       "notify": true,
       "url": "https://github.com/coolapk-desktop/coolapk-desktop/releases/tag/v1.51.2"
     }

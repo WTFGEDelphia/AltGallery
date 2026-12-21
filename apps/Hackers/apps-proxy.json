@@ -2,7 +2,7 @@
   "name": "Hackers",
   "subtitle": "Hackers AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Hackers",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
   "website": "https://github.com/weiran/Hackers",
   "tintColor": "#1C1C1E",
   "apps": [
@@ -12,10 +12,10 @@
       "developerName": "Weiran Zhang",
       "subtitle": "A native Hacker News reader for iPhone and iPad",
       "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
       ],
       "tintColor": "#1C1C1E",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "Hackers 5.6.4 is available.",
       "date": "2026-12-02T12:19:12Z",
       "tintColor": "#1C1C1E",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hackers/images/news.webp",
       "notify": true,
       "url": "https://github.com/weiran/Hackers/releases/tag/v5.6.4+175"
     }

@@ -2,7 +2,7 @@
   "name": "红果独立版",
   "subtitle": "红果独立版 AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for 红果独立版",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
   "website": "https://github.com/OOIUa/hongguo-ios",
   "tintColor": "#E8463F",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "OOIUa",
       "subtitle": "在 iPhone 上发现好剧，随时接着看",
       "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
       ],
       "tintColor": "#E8463F",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "红果独立版 0.2.2 is available.",
       "date": "2026-12-16T15:32:44Z",
       "tintColor": "#E8463F",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Hongguo/images/news.webp",
       "notify": true,
       "url": "https://github.com/OOIUa/hongguo-ios/releases/tag/v0.2.2"
     }

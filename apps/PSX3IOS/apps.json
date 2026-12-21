@@ -2,7 +2,7 @@
   "name": "PSX3IOS",
   "subtitle": "PSX3IOS AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for PSX3IOS",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
   "website": "https://github.com/xmiguel911x/PSX3IOS",
   "tintColor": "#5080D0",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "xmiguel911x",
       "subtitle": "PlayStation 3 emulator for iPhone and iPad",
       "localizedDescription": "A PlayStation 3 emulator for iPhone and iPad, built on RPCS3. Real games boot and play — the whole emulator core is exposed, with community game patches, trophies, play time, save data and 14 languages. Works with or without JIT.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/install.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/settings.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PSX3IOS/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PSX3IOS/images/install.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PSX3IOS/images/settings.webp"
       ],
       "tintColor": "#5080D0",
       "category": "games",
@@ -40,7 +40,7 @@
       "caption": "PSX3IOS 0.2.7-beta is available.",
       "date": "2026-09-02T20:35:54Z",
       "tintColor": "#5080D0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PSX3IOS/images/news.webp",
       "notify": true,
       "url": "https://github.com/xmiguel911x/PSX3IOS/releases/tag/v0.2.7-beta"
     }

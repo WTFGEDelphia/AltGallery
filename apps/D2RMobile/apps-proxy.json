@@ -2,7 +2,7 @@
   "name": "D2R Mobile",
   "subtitle": "D2R Mobile AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for D2R Mobile",
-  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
   "website": "https://github.com/d2r-mobile/d2r-mobile",
   "tintColor": "#F09020",
   "apps": [
@@ -12,12 +12,12 @@
       "developerName": "d2r-mobile",
       "subtitle": "Play Diablo II: Resurrected on iPhone and iPad",
       "localizedDescription": "Play Diablo II: Resurrected offline on iPhone and iPad with touch or controller support. Bring your own Nintendo Switch game files — the app includes no game content.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/map.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/trove.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/score.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/tomb.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/images/map.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/images/trove.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/images/score.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/images/tomb.webp"
       ],
       "tintColor": "#F09020",
       "category": "games",
@@ -41,7 +41,7 @@
       "caption": "D2R Mobile 1.0 is available.",
       "date": "2026-10-13T01:28:21Z",
       "tintColor": "#F09020",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/D2RMobile/images/news.webp",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/D2RMobile/images/news.webp",
       "notify": true,
       "url": "https://github.com/d2r-mobile/d2r-mobile/releases/tag/v1.0.1"
     }

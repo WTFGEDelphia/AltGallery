@@ -2,7 +2,7 @@
   "name": "HGhubX",
   "subtitle": "HGhubX AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for HGhubX",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
   "website": "https://github.com/zxsos/HGhubX",
   "tintColor": "#60CDFF",
   "apps": [
@@ -12,11 +12,11 @@
       "developerName": "zxsos",
       "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
       "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
+        "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
       ],
       "tintColor": "#60CDFF",
       "category": "entertainment",
@@ -40,7 +40,7 @@
       "caption": "HGhubX 3.8.2 is available.",
       "date": "2026-12-11T17:11:25Z",
       "tintColor": "#60CDFF",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/HGhubX/images/news.webp",
       "notify": true,
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.8.2"
     }
