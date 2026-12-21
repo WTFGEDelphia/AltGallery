@@ -5,25 +5,26 @@
 <h1 align="center">AltGallery</h1>
 
 <p align="center">
-  <a href="https://github.com/bebound/AltGallery"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbebound%2FAltGallery%2Fmaster%2Fall-apps.json&query=%24.apps.length&label=apps&color=4c8bf5&logo=appstore&logoColor=white" alt="Apps"></a>
-  <a href="https://github.com/bebound/AltGallery/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/bebound/AltGallery/update.yml?branch=master&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/bebound/AltGallery?color=d97706&logo=opensourceinitiative&logoColor=white" alt="License"></a>
-  <a href="https://altgallery.fromkk.com/"><img src="https://img.shields.io/badge/website-altgallery.fromkk.com-4c8bf5?logo=safari&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/WTFGEDelphia/AltGallery"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWTFGEDelphia%2FAltGallery%2Fmaster%2Fall-apps.json&query=%24.apps.length&label=apps&color=4c8bf5&logo=appstore&logoColor=white" alt="Apps"></a>
+  <a href="https://github.com/WTFGEDelphia/AltGallery/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/WTFGEDelphia/AltGallery/update.yml?branch=master&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/WTFGEDelphia/AltGallery?color=d97706&logo=opensourceinitiative&logoColor=white" alt="License"></a>
+  <a href="https://alt.delphiedu.com/"><img src="https://img.shields.io/badge/website-alt.delphiedu.com-4c8bf5?logo=safari&logoColor=white" alt="Website"></a>
 </p>
 
 <p align="center"><b>English</b> | <a href="README_CN.md">简体中文</a></p>
 
 <p>Curated AltStore sources for open-source iOS apps on GitHub. All sources are generated with <a href="https://github.com/bebound/AltGen">AltGen</a>. It can be used with <a href="https://github.com/altstoreio/Altstore">AltStore</a>, <a href="https://github.com/SideStore/SideStore">SideStore</a>, <a href="https://github.com/LiveContainer/LiveContainer">LiveContainer</a>, <a href="https://github.com/claration/Feather">Feather</a> or other compatible apps.</p>
 
-<p>Browse the AltGallery in your browser: <a href="https://altgallery.fromkk.com/">altgallery.fromkk.com</a></p>
+<p>Browse the AltGallery in your browser: <a href="https://alt.delphiedu.com/">alt.delphiedu.com</a></p>
+<p>This is a fork of <a href="https://github.com/bebound/AltGallery">bebound/AltGallery</a>, deployed at <a href="https://alt.delphiedu.com/">alt.delphiedu.com</a>; app curation requests still go to the upstream repository.</p>
 
 <p align="center">
-<a href="https://altdirect.app/?url=https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json" target="_blank">
+<a href="https://altdirect.app/?url=https://alt.delphiedu.com/all-apps.json" target="_blank">
 <img src="assets/add-alt-source.png" alt="Add AltSource" width="200">
 </a>
 </p>
 <p align="center">(Click the above image to add the all-in-one AltGallery source. Individual app sources live in the <code>apps</code> folder.)</p>
-<p align="center">Can't reach <code>github.com</code>? Use the <a href="https://altdirect.app/?url=https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps-proxy.json" target="_blank">gh-proxy mirror</a> instead — the resources all go through gh-proxy.com.</p>
+<p align="center">Can't reach <code>github.com</code>? Use the <a href="https://altdirect.app/?url=https://alt.delphiedu.com/all-apps-proxy.json" target="_blank">gh-proxy mirror</a> instead — the resources all go through gh-proxy.com.</p>
 
 ## Request an App
 

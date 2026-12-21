@@ -12,7 +12,7 @@ name: Build and deploy Cloudflare Pages
 #
 # Setup (once, outside this repo):
 #   1. Create a Direct Upload project: `npx wrangler pages project create
-#      altgallery --production-branch=master` (or create it in the dashboard
+#      delphia-altgallery --production-branch=master` (or create it in the dashboard
 #      without connecting a Git repository). A project connected to Git cannot
 #      be deployed this way; use the Git integration instead.
 #   2. Add the repository secrets CLOUDFLARE_API_TOKEN (API token with the
@@ -20,7 +20,7 @@ name: Build and deploy Cloudflare Pages
 
 on:
   workflow_run:
-    workflows: ["Update app sources and deploy GitHub Pages"]
+    workflows: ["Update app sources"]
     types: [completed]
   workflow_dispatch:
 
@@ -33,7 +33,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CLOUDFLARE_PROJECT_NAME: altgallery
+  CLOUDFLARE_PROJECT_NAME: delphia-altgallery
   CLOUDFLARE_PRODUCTION_BRANCH: master
 
 jobs:
@@ -67,6 +67,59 @@ jobs:
           # preview.html inlines the catalog for local file:// previews only.
           rm -f _site/preview.html
 
+      # Stage the source JSONs beside the catalog so the deployment serves
+      # the sources themselves, not just the browsing site. Missing files
+      # fail the deploy instead of silently shipping a catalog-only site.
+      - name: Stage source JSONs
+        run: |
+          set -euo pipefail
+          cp all-apps.json all-apps-proxy.json _site/
+          count=0
+          for d in apps/*/; do
+            name=$(basename "$d")
+            mkdir -p "_site/apps/$name"
+            cp "$d/apps.json" "$d/apps-proxy.json" "_site/apps/$name/"
+            count=$((count + 1))
+          done
+          apps=$(jq '.apps | length' all-apps.json)
+          echo "staged $count app dirs, catalog apps $apps"
+          echo "site files: $(find _site -type f | wc -l)"
+          find _site -type f -printf '%s %p\n' | sort -nr | head -1
+          test "$count" -eq "$apps"
+          # A top-level 404.html disables the SPA fallback, so missing
+          # source files return a real 404 instead of 200 HTML.
+          printf '<!doctype html><title>404</title>Not found\n' > _site/404.html
+
+      # Point every subscribe link at this deployment. SITE_BASE is the
+      # public base URL (custom domain) and must match SITE_URL in
+      # tools/build_site.py; the assertions fail the deploy on drift.
+      - name: Point catalog links at own source
+        env:
+          SITE_BASE: ${{ vars.SITE_BASE }}
+        run: |
+          set -euo pipefail
+          if ! printf '%s' "$SITE_BASE" | grep -Eq '^https://[^/]+/$'; then
+            echo "::error::SITE_BASE must look like https://example.com/ (got: '$SITE_BASE')"
+            exit 1
+          fi
+          jq --arg base "$SITE_BASE" '
+            .repo = "https://github.com/WTFGEDelphia/AltGallery"
+            | .rawBase = $base
+            | .allSource = ($base + "all-apps.json")
+            | .allSourceProxy = ($base + "all-apps-proxy.json")
+          ' _site/config.json > _site/config.json.tmp
+          mv _site/config.json.tmp _site/config.json
+          jq -e --arg base "$SITE_BASE" '
+            .repo == "https://github.com/WTFGEDelphia/AltGallery"
+            and .rawBase == $base
+            and .allSource == ($base + "all-apps.json")
+            and .allSourceProxy == ($base + "all-apps-proxy.json")
+          ' _site/config.json > /dev/null
+          if ! grep -Fq "<link rel=\"canonical\" href=\"$SITE_BASE\">" _site/index.html; then
+            echo "::error::canonical in _site/index.html does not match SITE_BASE ($SITE_BASE); SITE_URL and SITE_BASE must agree"
+            exit 1
+          fi
+
       # Deploy only the staged output, not the repository root: the catalog is
       # meant to be served as a static bundle, and _site/ is gitignored anyway.
       # Images are served from _site/media/, so Cloudflare can cache and
@@ -81,3 +134,15 @@ jobs:
             pages deploy _site
             --project-name=${{ env.CLOUDFLARE_PROJECT_NAME }}
             --branch=${{ env.CLOUDFLARE_PRODUCTION_BRANCH }}
+
+      # Failure alerting: only a successful deployment pings, so update
+      # failures, deploy failures and a disabled schedule all alert.
+      - name: Ping healthcheck
+        env:
+          HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
+        run: |
+          if [ -n "$HEALTHCHECK_PING_URL" ]; then
+            curl -fsS -m 10 --retry 3 "$HEALTHCHECK_PING_URL" || true
+          else
+            echo "::warning::HEALTHCHECK_PING_URL secret is not set; failure alerting is off"
+          fi

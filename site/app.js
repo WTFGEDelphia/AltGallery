@@ -231,6 +231,12 @@
     return (data && data.proxyPrefix) || DEFAULT_PROXY_PREFIX;
   }
 
+  // Source URLs hosted on this deployment (not raw.githubusercontent.com)
+  // must not get the gh-proxy prefix; only raw GitHub URLs are proxied.
+  function proxiedSourceURL(url) {
+    return url.startsWith(RAW_HOST) ? proxyPrefix() + url : url;
+  }
+
   function proxyURL(url) {
     if (!state.mirror || !url) return url;
     if (url.startsWith(RAW_HOST) || RELEASE_DOWNLOAD.test(url)) return proxyPrefix() + url;
@@ -252,7 +258,7 @@
   // plain source instead would leave AltStore fetching GitHub directly.
   function subscribeURL(app) {
     if (!state.mirror) return app.source || data.allSource;
-    return proxyPrefix() + (app.sourceProxy || data.allSourceProxy);
+    return proxiedSourceURL(app.sourceProxy || data.allSourceProxy);
   }
 
   function safeTint(value) {
@@ -457,12 +463,12 @@
     $("#repo-btn").href = data.repo || "#";
     $("#brand-mark").src = assetURL(data.icon);
     $("#hero-icon").src = assetURL(data.icon);
-    $("#add-all").href = addSourceLink(state.mirror ? proxyPrefix() + data.allSourceProxy : data.allSource);
+    $("#add-all").href = addSourceLink(state.mirror ? proxiedSourceURL(data.allSourceProxy) : data.allSource);
     $("#add-all").removeAttribute("aria-disabled");
     $("#add-all-icon").replaceChildren(svgIcon(PLUS_ICON, 14));
     $("#footer-source").href = data.allSource;
     $("#footer-source").textContent = "all-apps.json";
-    $("#footer-proxy").href = proxyPrefix() + data.allSourceProxy;
+    $("#footer-proxy").href = proxiedSourceURL(data.allSourceProxy);
     $("#footer-proxy").textContent = "all-apps-proxy.json";
 
     $("#search").disabled = false;

@@ -140,7 +140,7 @@ DEFAULT_OUT_DIR = Path("_site")
 # one place means moving the site is one edit. It is a subdomain of its own
 # (not a path under fromkk.com), which is what lets Google show "AltGallery"
 # as the site name instead of the domain-level "fromkk.com".
-SITE_URL = "https://altgallery.fromkk.com/"
+SITE_URL = "https://alt.delphiedu.com/"
 
 # The social/link-preview card. 1200x630 is the size every scraper (Open
 # Graph, Twitter, Slack, iMessage) renders without cropping.

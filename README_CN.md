@@ -5,25 +5,26 @@
 <h1 align="center">AltGallery</h1>
 
 <p align="center">
-  <a href="https://github.com/bebound/AltGallery"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbebound%2FAltGallery%2Fmaster%2Fall-apps.json&query=%24.apps.length&label=apps&color=4c8bf5&logo=appstore&logoColor=white" alt="Apps"></a>
-  <a href="https://github.com/bebound/AltGallery/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/bebound/AltGallery/update.yml?branch=master&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/bebound/AltGallery?color=d97706&logo=opensourceinitiative&logoColor=white" alt="License"></a>
-  <a href="https://altgallery.fromkk.com/"><img src="https://img.shields.io/badge/website-altgallery.fromkk.com-4c8bf5?logo=safari&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/WTFGEDelphia/AltGallery"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWTFGEDelphia%2FAltGallery%2Fmaster%2Fall-apps.json&query=%24.apps.length&label=apps&color=4c8bf5&logo=appstore&logoColor=white" alt="Apps"></a>
+  <a href="https://github.com/WTFGEDelphia/AltGallery/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/WTFGEDelphia/AltGallery/update.yml?branch=master&label=CI&logo=githubactions&logoColor=white" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/WTFGEDelphia/AltGallery?color=d97706&logo=opensourceinitiative&logoColor=white" alt="License"></a>
+  <a href="https://alt.delphiedu.com/"><img src="https://img.shields.io/badge/website-alt.delphiedu.com-4c8bf5?logo=safari&logoColor=white" alt="Website"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> | <b>简体中文</b></p>
 
 <p>精选 AltStore 软件源：汇聚 GitHub 上的开源 iOS 应用。所有源均由 <a href="https://github.com/bebound/AltGen">AltGen</a> 生成。可用于 <a href="https://github.com/altstoreio/Altstore">AltStore</a>、<a href="https://github.com/SideStore/SideStore">SideStore</a>、<a href="https://github.com/LiveContainer/LiveContainer">LiveContainer</a>、<a href="https://github.com/claration/Feather">Feather</a> 或其他兼容应用。</p>
 
-<p >在浏览器中浏览AltGallery：<a href="https://altgallery.fromkk.com/">altgallery.fromkk.com</a></p>
+<p >在浏览器中浏览AltGallery：<a href="https://alt.delphiedu.com/">alt.delphiedu.com</a></p>
+<p>本仓库是 <a href="https://github.com/bebound/AltGallery">bebound/AltGallery</a> 的 fork，部署于 <a href="https://alt.delphiedu.com/">alt.delphiedu.com</a>；应用收录请求仍请提交到上游仓库。</p>
 
 <p align="center">
-<a href="https://altdirect.app/?url=https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json" target="_blank">
+<a href="https://altdirect.app/?url=https://alt.delphiedu.com/all-apps.json" target="_blank">
 <img src="assets/add-alt-source.png" alt="Add AltSource" width="200">
 </a>
 </p>
 <p align="center">（点击上方图片添加包含全部应用的 AltGallery 源。单个应用的源位于 <code>apps</code> 文件夹。）</p>
-<p align="center">无法访问 <code>github.com</code>？请改用 <a href="https://altdirect.app/?url=https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps-proxy.json" target="_blank">gh-proxy 镜像</a>——所有资源均经由 gh-proxy.com 访问。</p>
+<p align="center">无法访问 <code>github.com</code>？请改用 <a href="https://altdirect.app/?url=https://alt.delphiedu.com/all-apps-proxy.json" target="_blank">gh-proxy 镜像</a>——所有资源均经由 gh-proxy.com 访问。</p>
 
 ## 请求添加应用
 

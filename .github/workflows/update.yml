@@ -1,4 +1,4 @@
-name: Update app sources and deploy GitHub Pages
+name: Update app sources
 
 on:
   schedule:
@@ -47,6 +47,32 @@ jobs:
           # so scheduled/push runs still fail on a broken repo.
           SKIP_FAILURES: ${{ inputs.skip_failures && '1' || '' }}
 
+      # Point generated source images at this fork instead of upstream.
+      # Runs before the proxy mirrors are generated so they inherit the
+      # rewritten URLs; altgen regenerates bebound URLs every run from
+      # apps/*/config.toml and assets/merge.toml, so this must run each time.
+      - name: Rewrite source image URLs to this fork
+        run: |
+          python3 - <<'PY'
+          import glob, pathlib
+          old = "https://raw.githubusercontent.com/bebound/AltGallery/"
+          new = "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/"
+          total = 0
+          for name in ["all-apps.json", *sorted(glob.glob("apps/*/apps.json"))]:
+              p = pathlib.Path(name)
+              text = p.read_text()
+              n = text.count(old)
+              if n:
+                  p.write_text(text.replace(old, new))
+                  total += n
+          print(f"rewrote {total} URLs")
+          assert total > 0
+          PY
+          if grep -q 'raw.githubusercontent.com/bebound/AltGallery' all-apps.json apps/*/apps.json; then
+            echo "::error::bebound raw URLs remain after rewrite"
+            exit 1
+          fi
+
       # Generate a proxy mirror beside each app source, using the same URL
       # rewriting rules as the combined all-apps source below.
       - name: Generate per-app proxy sources
@@ -90,43 +116,3 @@ jobs:
           git commit -m "chore: update app sources and proxy mirrors"
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
-  # Keep the commit check pending until the generated catalog is deployed.
-  pages:
-    name: Build and deploy GitHub Pages
-    needs: update
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    uses: ./.github/workflows/pages.yml
-
-  notify:
-    needs: update
-    if: failure()
-    runs-on: ubuntu-latest
-    permissions:
-      issues: write
-    steps:
-      - name: Create issue for failed update
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          FAILED_APP: ${{ needs.update.outputs.failed_app }}
-          FAILED_REPO: ${{ needs.update.outputs.failed_repo }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          set -euo pipefail
-          title="[CI] Update workflow failed"
-          open_issue="$(gh issue list --repo "$GH_REPO" --state open --limit 1000 --json number,title --jq '[.[] | select(.title == "[CI] Update workflow failed") | .number] | first // empty')"
-          if [[ -n "$open_issue" ]]; then
-            echo "Issue #$open_issue is already open; not creating a duplicate."
-            exit 0
-          fi
-
-          app="${FAILED_APP:-unknown; see workflow log}"
-          repo="unknown; see workflow log"
-          if [[ -n "${FAILED_REPO:-}" ]]; then
-            repo="https://github.com/$FAILED_REPO"
-          fi
-          body="$(printf 'The update workflow failed.\n\nFailed app (when identifiable): %s\nGitHub repo: %s\n\nWorkflow run: %s' "$app" "$repo" "$RUN_URL")"
-          gh issue create --repo "$GH_REPO" --title "$title" --body "$body"
