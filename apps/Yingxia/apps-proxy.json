@@ -1,0 +1,44 @@
+{
+  "apps": [
+    {
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "category": "entertainment",
+      "developerName": "jo32",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/icon.webp",
+      "localizedDescription": "映匣是原生 SwiftUI 开发的 TVBox 播放器，支持导入 TVBox JSON 订阅、多源聚合搜索与原生播放，适用于 iPhone 与 iPad。",
+      "name": "映匣 Yingxia",
+      "subtitle": "原生 TVBox 播放器，支持多源订阅与聚合搜索",
+      "tintColor": "#2563EB",
+      "versions": [
+        {
+          "buildVersion": "98",
+          "date": "2026-12-20T18:55:54Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "localizedDescription": "映匣 Yingxia 1.8.59 更新。",
+          "minOSVersion": "17.0",
+          "size": 255200387,
+          "version": "1.8.59"
+        }
+      ]
+    }
+  ],
+  "description": "AltStore source for Yingxia, updated by tools/update_yingxia.py from the author's site",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/icon.webp",
+  "name": "Yingxia",
+  "news": [
+    {
+      "appID": "com.jo32.yingxia.ios",
+      "caption": "映匣 Yingxia 1.8.59 已发布，点击查看官网。",
+      "date": "2026-12-20T18:55:54Z",
+      "identifier": "yingxia-1.8.59",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/images/news.webp",
+      "notify": true,
+      "tintColor": "#2563EB",
+      "title": "映匣 Yingxia 1.8.59 · 2026-12-20",
+      "url": "https://yingxia.getmegaportal.com/"
+    }
+  ],
+  "subtitle": "Yingxia AltStore source by AltGallery",
+  "tintColor": "#2563EB",
+  "website": "https://yingxia.getmegaportal.com/"
+}

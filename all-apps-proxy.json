@@ -3593,6 +3593,47 @@
       ]
     },
     {
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "category": "entertainment",
+      "developerName": "jo32",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/icon.webp",
+      "localizedDescription": "映匣是原生 SwiftUI 开发的 TVBox 播放器，支持导入 TVBox JSON 订阅、多源聚合搜索与原生播放，适用于 iPhone 与 iPad。",
+      "name": "映匣 Yingxia",
+      "subtitle": "原生 TVBox 播放器，支持多源订阅与聚合搜索",
+      "tintColor": "#2563EB",
+      "versions": [
+        {
+          "buildVersion": "98",
+          "date": "2026-12-20T18:55:54Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "localizedDescription": "映匣 Yingxia 1.8.59 更新。",
+          "minOSVersion": "17.0",
+          "size": 255200387,
+          "version": "1.8.59"
+        }
+      ]
+    },
+    {
+      "name": "洛雪音乐助手",
+      "bundleIdentifier": "cn.toside.music.mobile",
+      "developerName": "lyswhut",
+      "subtitle": "基于 React Native 开发的音乐软件",
+      "localizedDescription": "洛雪音乐助手移动版，一个基于 React Native 开发的音乐软件，支持多平台音源搜索、播放与歌词显示，可通过自定义源脚本扩展音源。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/LXMusicMobile/icon.webp",
+      "tintColor": "#4DAF7C",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.9.2.1",
+          "date": "2026-11-23T11:46:32Z",
+          "localizedDescription": "本版本新增 iOS 本地曲库，并同步上游 v1.9.2。Android 行为变化仅来自上游同步。\n\n### 新增（仅 iOS）\n\n- 本地曲库：添加文件夹授权（书签，重签后不失效）、扫描入库、\n  元数据与封面读取、歌曲 / 专辑 / 艺人 / 最近播放四个浏览页、\n  来源管理、多选批量操作、排除表与文件删除分级、歌词手动搜索、\n  下载完成曲目自动关联\n- 旧版本导入的绝对路径本地歌曲，重签后自动重新定位继续播放\n\n### 变更（同步上游 v1.9.2）\n\n- 修复 kg 歌单无法打开的问题\n- 音频卸载默认关闭（Android）；此前开启过的用户在设置迁移时\n  强制关闭（设置版本升至 2.1）\n- 升级 track-player 播放依赖（Android）\n\n### 其他\n\n- iOS 包为未签名 IPA，需 AltStore / SideStore 重签安装；\n  从上游版本更新需先卸载（签名不同）\n\n### File MD5\n```\nd56fb95cd6b6320500145224a4c1a0b2  lx-music-mobile-v1.9.2.1-arm64-v8a.apk\nc27e5e4c8c869704a61698f9bff9cf50  lx-music-mobile-v1.9.2.1-armeabi-v7a.apk\nb71d13c479e0148775cf2d8bb3599a0d  lx-music-mobile-v1.9.2.1-universal.apk\n01e72c54f3ef4b2185b3f522e43c3ed0  lx-music-mobile-v1.9.2.1-x86.apk\n09d7a514e733df49fd0a6d1b63d2c184  lx-music-mobile-v1.9.2.1-x86_64.apk\n1554a90e6ad355e90dbabc28691a0cf4  lx-music-mobile-v1.9.2.1-unsigned.ipa\n```\n\n\n本仓库签名与上游不同，从上游版本覆盖安装需先卸载。\n\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/wtfdelphia/lx-music-mobile/releases/download/v1.9.2.1/lx-music-mobile-v1.9.2.1-unsigned.ipa",
+          "size": 11016309,
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "OOIUa",
@@ -3684,6 +3725,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
       "notify": true,
       "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.37-release"
+    },
+    {
+      "appID": "com.jo32.yingxia.ios",
+      "caption": "映匣 Yingxia 1.8.59 已发布，点击查看官网。",
+      "date": "2026-12-20T18:55:54Z",
+      "identifier": "yingxia-1.8.59",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/images/news.webp",
+      "notify": true,
+      "tintColor": "#2563EB",
+      "title": "映匣 Yingxia 1.8.59 · 2026-12-20",
+      "url": "https://yingxia.getmegaportal.com/"
     },
     {
       "appID": "com.duke486.pixez.ipad",
@@ -4641,6 +4693,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/iPadn/images/news.webp",
       "notify": true,
       "url": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
+    },
+    {
+      "appID": "cn.toside.music.mobile",
+      "title": "洛雪音乐助手 1.9.2.1 · 23 Nov 2026",
+      "identifier": "洛雪音乐助手-release-v1.9.2.1",
+      "caption": "洛雪音乐助手 1.9.2.1 is available.",
+      "date": "2026-11-23T11:46:32Z",
+      "tintColor": "#4DAF7C",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/LXMusicMobile/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/wtfdelphia/lx-music-mobile/releases/tag/v1.9.2.1"
     },
     {
       "appID": "com.moffatman.chan",
