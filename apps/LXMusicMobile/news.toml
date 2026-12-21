@@ -1,0 +1,17 @@
+# render_news.py config: uv run tools/render_news.py --out apps/LXMusicMobile
+# Colors left unset are auto-derived: tint from config.toml, background as
+# a light shade of the icon's dominant color.
+
+name = "洛雪音乐助手"
+tagline = "React Native 音乐软件"
+
+[colors]
+# BEGIN GENERATED DEFAULT COLORS (render_news.py)
+# tint = "#4DAF7C"  # NEW UPDATE badge + top-left glow (default: [app] tint_color)
+# tint_alt = "#4DAF7C"  # bottom-right glow (default: [source] tint_color)
+# background = "#D6EBE0"  # gradient base (derived from the icon's dominant color)
+# bg_mid = "#E7F3ED"  # gradient mid stop (derived from background)
+# bg_dark = "#BBDECB"  # gradient end stop (derived from background)
+# text_color = "#111111"  # app name (auto white/black)
+# tagline_color = "#51BD85"  # tagline text (derived from background)
+# END GENERATED DEFAULT COLORS

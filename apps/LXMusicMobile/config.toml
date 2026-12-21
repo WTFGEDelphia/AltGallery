@@ -1,0 +1,39 @@
+# altgen config for the LXMusicMobile AltStore source.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "wtfdelphia/lx-music-mobile"
+
+[source]
+name = "LXMusicMobile"
+subtitle = "LXMusicMobile AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for LXMusicMobile"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LXMusicMobile/icon.webp"
+website = "https://github.com/wtfdelphia/lx-music-mobile"
+tint_color = "#4DAF7C"
+
+[app]
+name = "洛雪音乐助手"
+bundle_identifier = "cn.toside.music.mobile"
+category = "entertainment"
+developer_name = "lyswhut"
+subtitle = "基于 React Native 开发的音乐软件"
+description = "洛雪音乐助手移动版，一个基于 React Native 开发的音乐软件，支持多平台音源搜索、播放与歌词显示，可通过自定义源脚本扩展音源。"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LXMusicMobile/icon.webp"
+tint_color = "#4DAF7C"
+min_os_version = "13.4"
+
+[versions]
+include_prereleases = false
+# Tags look like v1.9.2.1; keep all four numeric components as the version.
+version_pattern = "^v(\\d+\\.\\d+\\.\\d+(?:\\.\\d+)?)"
+# Releases also ship Android APKs; only the unsigned IPA is an iOS build.
+asset_pattern = "-unsigned\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LXMusicMobile/images/news.webp"
+
+[output]
+path = "apps.json"

@@ -38,6 +38,12 @@ jobs:
       # (their inline PEP 723 metadata covers their dependencies).
       - uses: astral-sh/setup-uv@v7
 
+      # Yingxia ships its IPA outside GitHub; this refreshes its
+      # hand-written source when the author's site shows a newer version.
+      # The script never fails the run (it warns and exits 0 on error).
+      - name: Check for Yingxia update
+        run: uv run tools/update_yingxia.py
+
       - name: Run update.sh
         id: update
         run: ./update.sh

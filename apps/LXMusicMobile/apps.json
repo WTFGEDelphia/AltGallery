@@ -1,0 +1,43 @@
+{
+  "name": "LXMusicMobile",
+  "subtitle": "LXMusicMobile AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for LXMusicMobile",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LXMusicMobile/icon.webp",
+  "website": "https://github.com/wtfdelphia/lx-music-mobile",
+  "tintColor": "#4DAF7C",
+  "apps": [
+    {
+      "name": "洛雪音乐助手",
+      "bundleIdentifier": "cn.toside.music.mobile",
+      "developerName": "lyswhut",
+      "subtitle": "基于 React Native 开发的音乐软件",
+      "localizedDescription": "洛雪音乐助手移动版，一个基于 React Native 开发的音乐软件，支持多平台音源搜索、播放与歌词显示，可通过自定义源脚本扩展音源。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LXMusicMobile/icon.webp",
+      "tintColor": "#4DAF7C",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.9.2.1",
+          "date": "2026-11-23T11:46:32Z",
+          "localizedDescription": "本版本新增 iOS 本地曲库，并同步上游 v1.9.2。Android 行为变化仅来自上游同步。\n\n### 新增（仅 iOS）\n\n- 本地曲库：添加文件夹授权（书签，重签后不失效）、扫描入库、\n  元数据与封面读取、歌曲 / 专辑 / 艺人 / 最近播放四个浏览页、\n  来源管理、多选批量操作、排除表与文件删除分级、歌词手动搜索、\n  下载完成曲目自动关联\n- 旧版本导入的绝对路径本地歌曲，重签后自动重新定位继续播放\n\n### 变更（同步上游 v1.9.2）\n\n- 修复 kg 歌单无法打开的问题\n- 音频卸载默认关闭（Android）；此前开启过的用户在设置迁移时\n  强制关闭（设置版本升至 2.1）\n- 升级 track-player 播放依赖（Android）\n\n### 其他\n\n- iOS 包为未签名 IPA，需 AltStore / SideStore 重签安装；\n  从上游版本更新需先卸载（签名不同）\n\n### File MD5\n```\nd56fb95cd6b6320500145224a4c1a0b2  lx-music-mobile-v1.9.2.1-arm64-v8a.apk\nc27e5e4c8c869704a61698f9bff9cf50  lx-music-mobile-v1.9.2.1-armeabi-v7a.apk\nb71d13c479e0148775cf2d8bb3599a0d  lx-music-mobile-v1.9.2.1-universal.apk\n01e72c54f3ef4b2185b3f522e43c3ed0  lx-music-mobile-v1.9.2.1-x86.apk\n09d7a514e733df49fd0a6d1b63d2c184  lx-music-mobile-v1.9.2.1-x86_64.apk\n1554a90e6ad355e90dbabc28691a0cf4  lx-music-mobile-v1.9.2.1-unsigned.ipa\n```\n\n\n本仓库签名与上游不同，从上游版本覆盖安装需先卸载。\n\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)",
+          "downloadURL": "https://github.com/wtfdelphia/lx-music-mobile/releases/download/v1.9.2.1/lx-music-mobile-v1.9.2.1-unsigned.ipa",
+          "size": 11016309,
+          "minOSVersion": "13.4"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "cn.toside.music.mobile",
+      "title": "洛雪音乐助手 1.9.2.1 · 23 Nov 2026",
+      "identifier": "洛雪音乐助手-release-v1.9.2.1",
+      "caption": "洛雪音乐助手 1.9.2.1 is available.",
+      "date": "2026-11-23T11:46:32Z",
+      "tintColor": "#4DAF7C",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LXMusicMobile/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/wtfdelphia/lx-music-mobile/releases/tag/v1.9.2.1"
+    }
+  ]
+}

@@ -281,6 +281,9 @@ Free and open-source iPhone location teleport — tap the map, search a place, o
 ### <img src="apps/LSX4/icon.webp" alt="LSX4 icon" width="24" align="top"> <a href="https://github.com/lpfoj/lsx4">LSX4</a>
 Open-source PS4/PS5 emulator — the current iOS build plays PS4 games and needs iOS 26+ with JIT.
 
+### <img src="apps/LXMusicMobile/icon.webp" alt="LXMusicMobile icon" width="24" align="top"> <a href="https://github.com/wtfdelphia/lx-music-mobile">LXMusicMobile</a>
+基于 React Native 开发的音乐软件 — 洛雪音乐助手移动版，支持多平台音源与自定义源脚本。
+
 ### <img src="apps/Madeira/icon.webp" alt="Madeira icon" width="24" align="top"> <a href="https://github.com/willfaust/Madeira">Madeira</a>
 Windows PC games on your iPhone — unmodified x86-64 games run through Wine, FEX-Emu and Metal, no jailbreak.
 
@@ -472,6 +475,9 @@ File browser and maintenance panel for your own app containers — browse, clean
 
 ### <img src="apps/lagado-ios/icon.webp" alt="小浣熊阅读 icon" width="24" align="top"> <a href="https://github.com/Aminark/legado-ios">小浣熊阅读</a>
 搜书快一点，读书舒服一点 — 兼容阅读书源，并支持本地 TXT / EPUB、离线听书与 RSS。
+
+### <img src="apps/Yingxia/icon.webp" alt="Yingxia icon" width="24" align="top"> <a href="https://yingxia.getmegaportal.com/">映匣 Yingxia</a>
+原生 TVBox 播放器，支持多源订阅与聚合搜索 — SwiftUI 原生开发，适用于 iPhone 与 iPad。
 
 ### <img src="apps/YouProEXTRA/icon.webp" alt="YouProEXTRA icon" width="24" align="top"> <a href="https://github.com/mrdrvt99/YouProEXTRA">YouProEXTRA</a>
 YouTube mod with customizable tweaks — YouPro, YTLite and other modules bundled into one IPA builder.

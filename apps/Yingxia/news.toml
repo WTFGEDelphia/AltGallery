@@ -1,0 +1,19 @@
+# render_news.py config: uv run tools/render_news.py --out apps/Yingxia
+# Colors left unset are auto-derived: background as a light shade of the
+# icon's dominant color. Yingxia has no config.toml (hand-written source,
+# updated by tools/update_yingxia.py), so pin the tint here.
+
+name = "映匣 Yingxia"
+tagline = "TVBox 播放器"
+
+[colors]
+tint = "#2563EB"
+# BEGIN GENERATED DEFAULT COLORS (render_news.py)
+# tint = "#73B480"  # NEW UPDATE badge + top-left glow (default: [app] tint_color)
+# tint_alt = "#73B480"  # bottom-right glow (default: [source] tint_color)
+# background = "#D6E8EB"  # gradient base (derived from the icon's dominant color)
+# bg_mid = "#E7F2F3"  # gradient mid stop (derived from background)
+# bg_dark = "#BBD9DE"  # gradient end stop (derived from background)
+# text_color = "#111111"  # app name (auto white/black)
+# tagline_color = "#51AEBD"  # tagline text (derived from background)
+# END GENERATED DEFAULT COLORS

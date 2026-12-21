@@ -281,6 +281,9 @@ Jellyfin 和 Emby 媒体库客户端 — 支持 iOS 和 Android，通过 media_k
 ### <img src="apps/LSX4/icon.webp" alt="LSX4 icon" width="24" align="top"> <a href="https://github.com/lpfoj/lsx4">LSX4</a>
 开源 PS4/PS5 模拟器——当前 iOS 版本可游玩 PS4 游戏，需要 iOS 26+ 与 JIT。
 
+### <img src="apps/LXMusicMobile/icon.webp" alt="LXMusicMobile icon" width="24" align="top"> <a href="https://github.com/wtfdelphia/lx-music-mobile">LXMusicMobile</a>
+基于 React Native 开发的音乐软件 — 洛雪音乐助手移动版，支持多平台音源与自定义源脚本。
+
 ### <img src="apps/Madeira/icon.webp" alt="Madeira icon" width="24" align="top"> <a href="https://github.com/willfaust/Madeira">Madeira</a>
 iPhone 上的 Windows PC 游戏——未经修改的 x86-64 游戏经 Wine、FEX-Emu 与 Metal 运行，无需越狱。
 
@@ -472,6 +475,9 @@ iOS 沙盒越权检测与侧载 IPA 审查工具——面向 iOS 26.2+ / iOS 27.
 
 ### <img src="apps/lagado-ios/icon.webp" alt="小浣熊阅读 icon" width="24" align="top"> <a href="https://github.com/Aminark/legado-ios">小浣熊阅读</a>
 搜书快一点，读书舒服一点 — 兼容阅读书源，并支持本地 TXT / EPUB、离线听书与 RSS。
+
+### <img src="apps/Yingxia/icon.webp" alt="Yingxia icon" width="24" align="top"> <a href="https://yingxia.getmegaportal.com/">映匣 Yingxia</a>
+原生 TVBox 播放器，支持多源订阅与聚合搜索 — SwiftUI 原生开发，适用于 iPhone 与 iPad。
 
 ### <img src="apps/YouProEXTRA/icon.webp" alt="YouProEXTRA icon" width="24" align="top"> <a href="https://github.com/mrdrvt99/YouProEXTRA">YouProEXTRA</a>
 可自定义调整项的 YouTube 修改版——把 YouPro、YTLite 等模块打包进一个 IPA 构建工具。
