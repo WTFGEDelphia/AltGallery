@@ -8,7 +8,7 @@ on:
       skip_failures:
         description: "Skip apps whose repo fails (404/renamed) instead of failing the whole run"
         type: boolean
-        default: false
+        default: true
   push:
     branches:
       - master
@@ -49,9 +49,9 @@ jobs:
         run: ./update.sh
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          # Only set (to "1") when a manual run ticked the box; empty otherwise,
-          # so scheduled/push runs still fail on a broken repo.
-          SKIP_FAILURES: ${{ inputs.skip_failures && '1' || '' }}
+          # Always skip broken apps (404/renamed) so one dead repo
+          # cannot block updates for every other app.
+          SKIP_FAILURES: "1"
 
       # Point generated source images at this fork instead of upstream.
       # Runs before the proxy mirrors are generated so they inherit the
