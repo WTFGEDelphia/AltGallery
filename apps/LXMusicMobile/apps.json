@@ -17,11 +17,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.9.2.1",
-          "date": "2026-11-23T11:46:32Z",
-          "localizedDescription": "本版本新增 iOS 本地曲库，并同步上游 v1.9.2。Android 行为变化仅来自上游同步。\n\n### 新增（仅 iOS）\n\n- 本地曲库：添加文件夹授权（书签，重签后不失效）、扫描入库、\n  元数据与封面读取、歌曲 / 专辑 / 艺人 / 最近播放四个浏览页、\n  来源管理、多选批量操作、排除表与文件删除分级、歌词手动搜索、\n  下载完成曲目自动关联\n- 旧版本导入的绝对路径本地歌曲，重签后自动重新定位继续播放\n\n### 变更（同步上游 v1.9.2）\n\n- 修复 kg 歌单无法打开的问题\n- 音频卸载默认关闭（Android）；此前开启过的用户在设置迁移时\n  强制关闭（设置版本升至 2.1）\n- 升级 track-player 播放依赖（Android）\n\n### 其他\n\n- iOS 包为未签名 IPA，需 AltStore / SideStore 重签安装；\n  从上游版本更新需先卸载（签名不同）\n\n### File MD5\n```\nd56fb95cd6b6320500145224a4c1a0b2  lx-music-mobile-v1.9.2.1-arm64-v8a.apk\nc27e5e4c8c869704a61698f9bff9cf50  lx-music-mobile-v1.9.2.1-armeabi-v7a.apk\nb71d13c479e0148775cf2d8bb3599a0d  lx-music-mobile-v1.9.2.1-universal.apk\n01e72c54f3ef4b2185b3f522e43c3ed0  lx-music-mobile-v1.9.2.1-x86.apk\n09d7a514e733df49fd0a6d1b63d2c184  lx-music-mobile-v1.9.2.1-x86_64.apk\n1554a90e6ad355e90dbabc28691a0cf4  lx-music-mobile-v1.9.2.1-unsigned.ipa\n```\n\n\n本仓库签名与上游不同，从上游版本覆盖安装需先卸载。\n\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)",
-          "downloadURL": "https://github.com/wtfdelphia/lx-music-mobile/releases/download/v1.9.2.1/lx-music-mobile-v1.9.2.1-unsigned.ipa",
-          "size": 11016309,
+          "version": "1.9.4.1",
+          "date": "2026-12-23T05:38:11Z",
+          "localizedDescription": "本版本同步上游 v1.9.4，修复网易云歌单、酷狗搜索、歌词解析\n与音频卸载设置迁移问题。iOS 本地曲库与下载功能无变化。\n\n### 修复（同步上游 v1.9.3 / v1.9.4）\n\n- 修复 wy 歌单详情因 linuxapi 失效无法打开，改走 eapiRequest\n  并透传 cookie 请求头\n- 修复 kg 搜索折叠子项去重键误用父项字段导致子版本丢失\n- 修复歌词时间标签解析：lrc-file-parser 升至 2.5.0，Android\n  桌面歌词一位数毫秒补零修正，双端 100ms 歌词提前量恢复\n- 修复音频卸载手动开启后每次冷启动被重置为关闭；存量设置\n  迁移正常触发（设置版本升至 2.2）\n\n### 变更\n\n- 升级 track-player 播放依赖（Android）\n\n### 其他\n\n- iOS 包为未签名 IPA，需 AltStore / SideStore 重签安装；\n  从上游版本更新需先卸载（签名不同）\n- Android APK 签名与上游不同，从上游版本覆盖安装需先卸载\n\n### File MD5\n```\n044f0de81e44adb165e8e49d87a34317  lx-music-mobile-v1.9.4.1-arm64-v8a.apk\nbb0521eb7a6f2aca5fd86bce217cd894  lx-music-mobile-v1.9.4.1-armeabi-v7a.apk\n7d362fd21a011e0cdc10081fa7878176  lx-music-mobile-v1.9.4.1-universal.apk\n1158983295b030ede859bc2522054368  lx-music-mobile-v1.9.4.1-x86.apk\n6c2f44d8e6e458d0212ce511f17992eb  lx-music-mobile-v1.9.4.1-x86_64.apk\n15075d0a022594f45188c2e4f389b3f6  lx-music-mobile-v1.9.4.1-unsigned.ipa\n```\n\n\n本仓库签名与上游不同，从上游版本覆盖安装需先卸载。\n\n[软件安装包说明](https://lyswhut.github.io/lx-music-doc/download#%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E5%8C%85%E8%AF%B4%E6%98%8E)",
+          "downloadURL": "https://github.com/wtfdelphia/lx-music-mobile/releases/download/v1.9.4.1/lx-music-mobile-v1.9.4.1-unsigned.ipa",
+          "size": 11016020,
           "minOSVersion": "13.4"
         }
       ]
@@ -30,14 +30,14 @@
   "news": [
     {
       "appID": "cn.toside.music.mobile",
-      "title": "洛雪音乐助手 1.9.2.1 · 23 Nov 2026",
-      "identifier": "洛雪音乐助手-release-v1.9.2.1",
-      "caption": "洛雪音乐助手 1.9.2.1 is available.",
-      "date": "2026-11-23T11:46:32Z",
+      "title": "洛雪音乐助手 1.9.4.1 · 23 Dec 2026",
+      "identifier": "洛雪音乐助手-release-v1.9.4.1",
+      "caption": "洛雪音乐助手 1.9.4.1 is available.",
+      "date": "2026-12-23T05:38:11Z",
       "tintColor": "#4DAF7C",
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/LXMusicMobile/images/news.webp",
       "notify": true,
-      "url": "https://github.com/wtfdelphia/lx-music-mobile/releases/tag/v1.9.2.1"
+      "url": "https://github.com/wtfdelphia/lx-music-mobile/releases/tag/v1.9.4.1"
     }
   ]
 }
