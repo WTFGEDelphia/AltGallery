@@ -1111,6 +1111,9 @@ def main() -> int:
         icon_names = write_site_icons(logo_path, out_dir, tint_color(source))
     else:
         warn("cannot find the site logo in the working tree; the page will have no icon")
+    headers_file = site_dir / "_headers"
+    if headers_file.is_file():
+        (out_dir / "_headers").write_bytes(headers_file.read_bytes())
     write_manifest(source, out_dir)
     write_robots(out_dir)
     write_sitemap(out_dir)
@@ -1223,6 +1226,7 @@ def main() -> int:
         "app.js",
         *icon_names,
         "site.webmanifest",
+        "_headers",
         "robots.txt",
         "sitemap.xml",
         "catalog.json",

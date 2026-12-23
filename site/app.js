@@ -96,7 +96,7 @@
       "card.github": "GitHub",
       "card.download": "Download IPA",
       "modal.close": "Close",
-      "footer.note": "Catalog generated from GitHub Releases with AltGen; sources refresh every 6 hours.",
+      "footer.note": "Catalog generated with AltGen and custom update checks; sources refresh every 6 hours.",
       "footer.request": "Request an app"
     },
     zh: {
@@ -156,7 +156,7 @@
       "card.github": "GitHub",
       "card.download": "下载 IPA",
       "modal.close": "关闭",
-      "footer.note": "目录由 AltGen 从 GitHub Releases 生成，每 6 小时更新一次。",
+      "footer.note": "目录由 AltGen 及自维护的更新检测生成，每 6 小时刷新一次。",
       "footer.request": "请求添加 App"
     }
   };
@@ -443,7 +443,6 @@
       button.disabled = !data;
     });
     $("#mode-note").textContent = t(state.mirror ? "hero.modeMirror" : "hero.modeDirect");
-    syncUmamiMode();
     if (!data) $("#hero-meta").textContent = t("load.loading");
   }
 
@@ -1115,10 +1114,6 @@
         target: "_blank",
         rel: "noopener",
         "data-subscribe": app.bundleID,
-        "data-umami-event": "Add single source",
-        "data-umami-event-app": app.name,
-        "data-umami-event-category": app.category || "",
-        "data-umami-event-mode": state.mirror ? "mirror" : "direct",
         "aria-label": t("card.add") + " — " + app.name
       },
       svgIcon(PLUS_ICON, 12),
@@ -1210,11 +1205,9 @@
   // ones already on screen instead of rebuilding the grid, which would throw
   // away the reader's place in it (and restart the rail's drift).
   function refreshSubscriptions() {
-    const mode = state.mirror ? "mirror" : "direct";
     for (const link of document.querySelectorAll("[data-subscribe]")) {
       const app = appById.get(link.dataset.subscribe);
       if (app) link.href = addSourceLink(subscribeURL(app));
-      link.setAttribute("data-umami-event-mode", mode);
     }
   }
 
@@ -1228,18 +1221,14 @@
           href: addSourceLink(subscribeURL(app)),
           target: "_blank",
           rel: "noopener",
-          "data-subscribe": app.bundleID,
-          "data-umami-event": "Add single source",
-          "data-umami-event-app": app.name,
-          "data-umami-event-category": app.category || "",
-          "data-umami-event-mode": state.mirror ? "mirror" : "direct"
+          "data-subscribe": app.bundleID
         },
         svgIcon(PLUS_ICON, 14),
         h("span", { text: t("card.add") })
       )
     );
     if (app.repo) {
-      actions.append(h("a", { class: "btn btn-ghost", href: app.repo, target: "_blank", rel: "noopener", "data-umami-event": "View on GitHub", "data-umami-event-app": app.name, "data-umami-event-category": app.category || "", text: t("card.github") }));
+      actions.append(h("a", { class: "btn btn-ghost", href: app.repo, target: "_blank", rel: "noopener", text: t("card.github") }));
     }
     if (app.download) {
       actions.append(h("a", { class: "btn btn-ghost", href: proxyURL(app.download), target: "_blank", rel: "noopener", text: t("card.download") }));
@@ -1649,11 +1638,6 @@
     if (state.modalId) renderModalBody();
   }
 
-  function syncUmamiMode() {
-    const mode = state.mirror ? "mirror" : "direct";
-    const addAll = $("#add-all");
-    if (addAll) addAll.setAttribute("data-umami-event-mode", mode);
-  }
 
   function initState() {
     const storedLang = storeRead(STORE_KEY.lang);

@@ -16,7 +16,7 @@
 <p>精选 AltStore 软件源：汇聚 GitHub 上的开源 iOS 应用。所有源均由 <a href="https://github.com/bebound/AltGen">AltGen</a> 生成。可用于 <a href="https://github.com/altstoreio/Altstore">AltStore</a>、<a href="https://github.com/SideStore/SideStore">SideStore</a>、<a href="https://github.com/LiveContainer/LiveContainer">LiveContainer</a>、<a href="https://github.com/claration/Feather">Feather</a> 或其他兼容应用。</p>
 
 <p >在浏览器中浏览AltGallery：<a href="https://alt.delphia.de5.net/">alt.delphia.de5.net</a></p>
-<p>本仓库是 <a href="https://github.com/bebound/AltGallery">bebound/AltGallery</a> 的 fork，部署于 <a href="https://alt.delphia.de5.net/">alt.delphia.de5.net</a>；应用收录请求仍请提交到上游仓库。</p>
+<p>本仓库是 <a href="https://github.com/bebound/AltGallery">bebound/AltGallery</a> 的 fork，部署于 <a href="https://alt.delphia.de5.net/">alt.delphia.de5.net</a>。</p>
 
 <p align="center">
 <a href="https://altdirect.app/?url=https://alt.delphia.de5.net/all-apps.json" target="_blank">
@@ -28,7 +28,7 @@
 
 ## 请求添加应用
 
-没找到想要的应用？[提交 issue](https://github.com/bebound/AltGallery/issues/new)，并附上应用名称及其 GitHub 仓库链接（或 IPA / Release URL），以便我评估。
+没找到想要的应用？[提交 issue](https://github.com/WTFGEDelphia/AltGallery/issues/new)，并附上应用名称及其 GitHub 仓库链接（或 IPA / Release URL），以便我评估。
 
 请注意，AltGallery 不会收录所有提议的项目：提交 issue 或 PR 不代表应用一定会被收录，也不代表 PR 一定会合并。我会优先考虑有稳定维护记录、社区关注度较高的项目。每项提议都会单独评估，不符合这些标准或项目范围的投稿可能会被拒绝或关闭。
 
@@ -100,9 +100,6 @@ iOS 应用下载与签名工具 — 支持 App Store 与 TestFlight 应用管理
 
 ### <img src="apps/Asspp/icon.webp" alt="Asspp icon" width="24" align="top"> <a href="https://github.com/Lakr233/Asspp">Asspp</a>
 多区域 App Store 管理利器——即时切换商店区域、保留任意区域的官方 IPA 资料库，无需退出登录。
-
-### <img src="apps/BCD/icon.webp" alt="BCD icon" width="24" align="top"> <a href="https://github.com/thebcd69/bcd-games">BCD</a>
-iPhone 与 iPad 上的 Windows 游戏——由 Wine、FEX 与 Metal 驱动、内置 Steam 和 GOG 的快速手柄友好启动器。
 
 ### <img src="apps/Beans-Music/icon.webp" alt="Beans Music icon" width="24" align="top"> <a href="https://github.com/XIaodou0416/Beans-Music">Beans Music</a>
 使用 SwiftUI 开发的多平台音乐播放器——内置网易云、QQ 与酷狗音乐源，支持本地歌单、离线下载与逐字歌词。

@@ -53,6 +53,28 @@ jobs:
           # cannot block updates for every other app.
           SKIP_FAILURES: "1"
 
+      # Skipped apps keep their stale source; alert instead of staying
+      # silent. The fail ping marks the check down until the next
+      # successful Cloudflare deploy pings it back up.
+      - name: Alert on skipped apps
+        if: steps.update.outputs.skipped_apps != ''
+        env:
+          SKIPPED_APPS: ${{ steps.update.outputs.skipped_apps }}
+          HEALTHCHECK_PING_URL: ${{ secrets.HEALTHCHECK_PING_URL }}
+        run: |
+          echo "::warning title=Skipped apps::AltGen failed for: $SKIPPED_APPS"
+          {
+            echo "### Skipped apps (stale source kept)"
+            echo
+            echo "$SKIPPED_APPS"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$HEALTHCHECK_PING_URL" ]; then
+            curl -fsS -m 10 --retry 3 -o /dev/null "$HEALTHCHECK_PING_URL/fail" \
+              || echo "::warning::Healthchecks fail ping did not go through"
+          else
+            echo "::warning::HEALTHCHECK_PING_URL secret is not set; skipped-app alert not sent"
+          fi
+
       # Point generated source images at this fork instead of upstream.
       # Runs before the proxy mirrors are generated so they inherit the
       # rewritten URLs; altgen regenerates bebound URLs every run from

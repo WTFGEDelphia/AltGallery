@@ -16,7 +16,7 @@
 <p>Curated AltStore sources for open-source iOS apps on GitHub. All sources are generated with <a href="https://github.com/bebound/AltGen">AltGen</a>. It can be used with <a href="https://github.com/altstoreio/Altstore">AltStore</a>, <a href="https://github.com/SideStore/SideStore">SideStore</a>, <a href="https://github.com/LiveContainer/LiveContainer">LiveContainer</a>, <a href="https://github.com/claration/Feather">Feather</a> or other compatible apps.</p>
 
 <p>Browse the AltGallery in your browser: <a href="https://alt.delphia.de5.net/">alt.delphia.de5.net</a></p>
-<p>This is a fork of <a href="https://github.com/bebound/AltGallery">bebound/AltGallery</a>, deployed at <a href="https://alt.delphia.de5.net/">alt.delphia.de5.net</a>; app curation requests still go to the upstream repository.</p>
+<p>This is a fork of <a href="https://github.com/bebound/AltGallery">bebound/AltGallery</a>, deployed at <a href="https://alt.delphia.de5.net/">alt.delphia.de5.net</a>.</p>
 
 <p align="center">
 <a href="https://altdirect.app/?url=https://alt.delphia.de5.net/all-apps.json" target="_blank">
@@ -28,7 +28,7 @@
 
 ## Request an App
 
-Have an app in mind? [Open an issue](https://github.com/bebound/AltGallery/issues/new) with its name and a link to the GitHub repo (or an IPA / release URL) so I can review it.
+Have an app in mind? [Open an issue](https://github.com/WTFGEDelphia/AltGallery/issues/new) with its name and a link to the GitHub repo (or an IPA / release URL) so I can review it.
 
 Please note that AltGallery is curated: submitting an issue or PR does not guarantee that an app will be added or a change merged. I prioritize projects with a consistent track record of active maintenance and clear community interest. Each suggestion is reviewed individually, and submissions that don't fit these criteria may be declined or closed.
 
@@ -100,9 +100,6 @@ PlayStation 2 emulator for ARM64 — a free, open-source fork of PCSX2 with nati
 
 ### <img src="apps/Asspp/icon.webp" alt="Asspp icon" width="24" align="top"> <a href="https://github.com/Lakr233/Asspp">Asspp</a>
 The ultimate multi-region App Store manager — switch storefronts instantly and keep an IPA library from any region without signing out.
-
-### <img src="apps/BCD/icon.webp" alt="BCD icon" width="24" align="top"> <a href="https://github.com/thebcd69/bcd-games">BCD</a>
-Windows games on iPhone and iPad — a fast, controller-friendly launcher with Steam and GOG built in, powered by Wine, FEX and Metal.
 
 ### <img src="apps/Beans-Music/icon.webp" alt="Beans Music icon" width="24" align="top"> <a href="https://github.com/XIaodou0416/Beans-Music">Beans Music</a>
 使用 SwiftUI 开发的多平台音乐播放器——内置网易云、QQ 与酷狗音乐源，支持本地歌单、离线下载与逐字歌词。

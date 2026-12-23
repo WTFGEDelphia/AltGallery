@@ -95,6 +95,12 @@ for app_dir in apps/*/; do
   fi
 done
 
+if [[ -n "${GITHUB_OUTPUT:-}" ]]; then
+  skipped_names=()
+  for name in "${failed[@]}"; do skipped_names+=("${name#apps/}"); done
+  echo "skipped_apps=${skipped_names[*]}" >> "$GITHUB_OUTPUT"
+fi
+
 if [[ ${#failed[@]} -gt 0 ]]; then
   echo "Skipped ${#failed[@]} app(s): ${failed[*]}" >&2
   if [[ -n "${GITHUB_ACTIONS:-}" ]]; then
