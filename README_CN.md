@@ -511,6 +511,79 @@ AltGallery/
 └── ...
 ```
 
+## 部署方式
+
+本 fork 自托管在 Cloudflare Pages 上：全部订阅入口（全量源、单 App 源、直链与
+镜像）都由 <https://alt.delphia.de5.net/> 提供。
+
+**运行方式**
+
+1. `Update app sources`（`.github/workflows/update.yml`）每 6 小时运行一次
+   （push 到 `master` 和手动 dispatch 也会触发）。它用 AltGen 加自维护的更新
+   检测重新生成源，把图片 raw 地址改写到本 fork，生成镜像源，并把结果提交回仓库。
+2. `Build and deploy Cloudflare Pages`（`.github/workflows/pages-cloudflare.yml`）
+   由 `workflow_run` 触发，只在 update 成功时部署。这一层间接是必需的：用
+   `GITHUB_TOKEN` 推送的提交[不会触发 `push` 工作流](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow#triggering-a-workflow-from-a-workflow)，
+   bot 自己的源提交永远启动不了部署。该 job 构建站点、Stage 源 JSON 与顶层
+   `404.html`（让缺失文件返回真 404 而不是 SPA fallback）、把目录 config 改写
+   到 `SITE_BASE` 并做断言、用 `cloudflare/wrangler-action`（Direct Upload）
+   部署到 Pages 项目 `delphia-altgallery`，成功后 ping Healthchecks。
+3. 自定义域 `alt.delphia.de5.net` 绑定在该项目上；`*.pages.dev` 地址提供同一份部署。
+
+**复现步骤（顺序重要）**
+
+1. Fork 仓库，但先不要启用 Actions。
+2. 创建 Cloudflare Pages **Direct Upload** 项目（不要连接 Git——连接 Git 的项目
+   由 Cloudflare 自己构建，无法用这种方式部署）。控制台创建表单没有生产分支
+   字段且默认 `main`；创建后在项目「设置」里把生产分支改成 `master`，否则
+   `--branch=master` 的部署只会进预览环境。
+3. 在项目的「自定义域」页签绑定你的域名。zone 在同一 Cloudflare 账户时 DNS
+   记录自动创建；Cloudflare 之外的子域名需手动加 CNAME 指向
+   `<project>.pages.dev`（先在控制台关联域名，否则会 522）；根域名（apex）
+   必须是同一账户下的 zone。见
+   [Cloudflare 自定义域文档](https://developers.cloudflare.com/pages/configuration/custom-domains/)。
+4. 创建专用 API Token，权限只给 Account → Cloudflare Pages → Edit。注意该权限
+   是账户级的——覆盖该账户全部 Pages 项目，所以 Token 要专用。
+5. 在仓库 Settings → Secrets and variables → Actions 里添加 **Secret**
+   `CLOUDFLARE_API_TOKEN`、`CLOUDFLARE_ACCOUNT_ID`、`HEALTHCHECK_PING_URL`
+   （可选，但它是失败告警），以及 **Variable** `SITE_BASE`，值为
+   `https://<你的域名>/`——末尾斜杠必填，且必须是 Variable 不能是 Secret：
+   工作流读的是 `vars.SITE_BASE`，同名 Secret 读出来是空值，部署会在校验步
+   失败。代码里的域名也要同步改（`tools/build_site.py` 的 `SITE_URL`、
+   `site/index.html` 的 canonical/OG 地址、`assets/merge.toml` 的 `website`、
+   两份 README）；部署时会断言页面 canonical 与 `SITE_BASE` 一致。
+6. 最后在仓库 Actions 页 UI opt-in 启用工作流，并手动跑一次
+   `Update app sources`。[Fork 的定时工作流默认禁用](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)，
+   只用 API 启用可能回落到 `disabled_fork`，连 `workflow_run` 部署链也会停。
+   启用放最后是因为 push 到 `master` 同样触发 update 工作流——不要让它在
+   配置半成品时跑——且禁用期间的推送事后不会补触发。
+
+**关键坑**
+
+- 公开仓[60 天无仓库活动会禁用定时工作流](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)。
+  Healthchecks 检查（周期 6 小时、宽限 3 小时）是兜底：部署因任何原因停止，
+  ping 缺失就会告警。
+- 坏 App（上游仓库被删/改名）一律跳过而不是让整轮失败；skipped 名单会 ping
+  Healthchecks 的 `/fail` 端点，check 变为 down，直到下一次部署成功 ping 恢复。
+- `.github/workflows/pages.yml`（GitHub Pages）已在仓库设置中禁用，保留文件
+  只是为了与上游合并兼容。除非同时配置 GitHub Pages，否则不要启用它。
+- 回滚：Cloudflare 保留 Pages 部署 30 天，并永远保留最近 100 个与当前生产
+  版本；在项目「部署」页签回滚。见
+  [Pages 限额](https://developers.cloudflare.com/pages/platform/limits/)。
+- 同步上游：把 fork 自有补丁 commit rebase 到 `upstream/master`、丢弃 bot
+  生成的源提交、force push。不要用 GitHub 的「Sync fork」——生成的 JSON
+  文件几乎必冲突。
+
+**免费版限额与本站用量**（[官方限额](https://developers.cloudflare.com/pages/platform/limits/)）
+
+| 限额（免费版） | 本站 |
+|---|---|
+| 每月 500 次构建 | 约 120 次部署/月（每天 4 次；500 是 Git 集成构建的口径） |
+| 单次部署 20,000 个文件 | 约 1,050 个文件 |
+| 单文件 25 MiB | 最大文件不到 1 MiB |
+| 每项目 100 个自定义域 | 1 个 |
+| 每账户 100 个 Pages 项目 | 1 个 |
+
 ## Star 历史
 
 <a href="https://www.star-history.com/?repos=bebound%2Faltgallery&type=date&legend=top-left">

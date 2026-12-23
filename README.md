@@ -511,6 +511,97 @@ AltGallery/
 └── ...
 ```
 
+## Deployment
+
+This fork is self-hosted on Cloudflare Pages: every subscription entry point
+(the full source, per-app sources, direct and mirror) is served from
+<https://alt.delphia.de5.net/>.
+
+**How it runs**
+
+1. `Update app sources` (`.github/workflows/update.yml`) runs every 6 hours
+   (also on push to `master` and on manual dispatch). It regenerates the
+   sources with AltGen plus custom update checks, rewrites image raw URLs to
+   this fork, builds the mirror sources, and commits the result back.
+2. `Build and deploy Cloudflare Pages` (`.github/workflows/pages-cloudflare.yml`)
+   is triggered by `workflow_run` and only deploys when the update run
+   succeeds. This indirection is required: commits pushed with `GITHUB_TOKEN`
+   [do not trigger `push` workflows](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow#triggering-a-workflow-from-a-workflow),
+   so the bot's own source commits would never start a deployment. The job
+   builds the site, stages the source JSONs and a top-level `404.html` (so
+   missing files return a real 404 instead of the SPA fallback), rewrites the
+   catalog config to `SITE_BASE` with assertions, deploys with
+   `cloudflare/wrangler-action` (Direct Upload) to the Pages project
+   `delphia-altgallery`, and pings Healthchecks on success.
+3. The custom domain `alt.delphia.de5.net` is bound to that project; the
+   `*.pages.dev` address serves the same deployment.
+
+**Reproducing it (order matters)**
+
+1. Fork the repo, but do not enable Actions yet.
+2. Create a Cloudflare Pages **Direct Upload** project (no Git connection — a
+   Git-connected project is built by Cloudflare itself and cannot be deployed
+   this way). The dashboard creation form has no production-branch field and
+   defaults to `main`; set the production branch to `master` in the project
+   Settings afterwards, or `--branch=master` deployments land in preview only.
+3. Bind your custom domain in the project's Custom domains tab. If the zone
+   is in the same Cloudflare account, the DNS record is created for you; a
+   subdomain outside Cloudflare needs a manual CNAME to `<project>.pages.dev`
+   (associate the domain in the dashboard first, or it will 522); an apex
+   domain must be a zone in the same account. See
+   [Cloudflare's custom domain docs](https://developers.cloudflare.com/pages/configuration/custom-domains/).
+4. Create a dedicated API token with only Account → Cloudflare Pages → Edit.
+   Note this permission is account-level — it covers every Pages project in
+   the account, so keep the token dedicated to this purpose.
+5. In the repo's Settings → Secrets and variables → Actions, add the
+   **secrets** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` and
+   `HEALTHCHECK_PING_URL` (optional, but it is the failure alert), plus the
+   **variable** `SITE_BASE` set to `https://<your-domain>/` — the trailing
+   slash is required, and it must be a variable, not a secret: the workflow
+   reads `vars.SITE_BASE`, so a secret of the same name reads as empty and
+   the deploy fails its validation. Also change the domain in code
+   (`SITE_URL` in `tools/build_site.py`, the canonical/OG URLs in
+   `site/index.html`, `website` in `assets/merge.toml`, and both READMEs);
+   the deploy asserts the page canonical equals `SITE_BASE`.
+6. Last, enable workflows in the repo's Actions tab (the UI opt-in) and run
+   `Update app sources` once manually. [Scheduled workflows are disabled by
+   default in forks](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows),
+   and enabling them only via the API can fall back to `disabled_fork`, which
+   also stops the `workflow_run` deploy chain. Enabling last matters because
+   pushes to `master` also trigger the update workflow — you do not want a
+   half-configured run — and pushes made while workflows are disabled are
+   not replayed afterwards.
+
+**Gotchas**
+
+- In a public repo, [scheduled workflows are disabled after 60 days without
+  repository activity](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows).
+  The Healthchecks check (6-hour period, 3-hour grace) is the backstop: if
+  deployments stop for any reason, the missing ping alerts.
+- Broken apps (deleted/renamed upstream repos) are always skipped instead of
+  failing the whole run; the skipped list pings the Healthchecks `/fail`
+  endpoint so the check goes down until the next successful deploy.
+- `.github/workflows/pages.yml` (GitHub Pages) is intentionally disabled in
+  the repo settings and kept only to stay merge-compatible with upstream.
+  Do not enable it unless you also set up GitHub Pages.
+- Rollback: Cloudflare keeps Pages deployments for 30 days, and always keeps
+  the 100 most recent plus the current production deployment; roll back from
+  the project's Deployments tab. See
+  [Pages limits](https://developers.cloudflare.com/pages/platform/limits/).
+- Syncing upstream: rebase the fork-local commits onto `upstream/master`,
+  drop the bot-generated source commits, and force-push. Do not use GitHub's
+  "Sync fork" — the generated JSON files conflict almost every time.
+
+**Free-plan limits vs. this site** ([official limits](https://developers.cloudflare.com/pages/platform/limits/))
+
+| Limit (Free) | This site |
+|---|---|
+| 500 builds/month | ~120 deployments/month (4/day; the 500 figure is the Git-integration build quota) |
+| 20,000 files per deployment | ~1,050 files |
+| 25 MiB per file | largest file under 1 MiB |
+| 100 custom domains per project | 1 |
+| 100 Pages projects per account | 1 |
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=bebound%2Faltgallery&type=date&legend=top-left">
