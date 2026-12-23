@@ -2,7 +2,7 @@
   "name": "Gopeed",
   "subtitle": "Gopeed AltStore source by AltGallery & AltGen",
   "description": "Auto-updated AltStore source for Gopeed",
-  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Gopeed/icon.webp",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Gopeed/icon.webp",
   "website": "https://github.com/gopeedlab/gopeed",
   "tintColor": "#5DC76D",
   "apps": [
@@ -12,7 +12,7 @@
       "developerName": "gopeedlab",
       "subtitle": "支持 HTTP、BitTorrent、磁力链接、HLS、FTP、ed2k 的下载管理器",
       "localizedDescription": "Gopeed 是一款高速、现代的下载管理器，支持 HTTP、BitTorrent、磁力链接、HLS(m3u8)、FTP 和 ed2k 协议，基于 Golang 和 Flutter 开发，跨平台运行。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Gopeed/icon.webp",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Gopeed/icon.webp",
       "tintColor": "#5DC76D",
       "category": "utilities",
       "versions": [
@@ -35,7 +35,7 @@
       "caption": "Gopeed 2.0.0 is available.",
       "date": "2026-11-25T23:38:28Z",
       "tintColor": "#5DC76D",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Gopeed/images/news.webp",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Gopeed/images/news.webp",
       "notify": true,
       "url": "https://github.com/gopeedlab/gopeed/releases/tag/v2.0.0"
     }
