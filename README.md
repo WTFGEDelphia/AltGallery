@@ -26,6 +26,23 @@
 <p align="center">(Click the above image to add the all-in-one AltGallery source. Individual app sources live in the <code>apps</code> folder.)</p>
 <p align="center">Can't reach <code>github.com</code>? Use the <a href="https://altdirect.app/?url=https://alt.delphia.de5.net/all-apps-proxy.json" target="_blank">gh-proxy mirror</a> instead — the resources all go through gh-proxy.com.</p>
 
+## Usage
+
+Quick links:
+
+- **Add this source** — direct: <https://alt.delphia.de5.net/all-apps.json> ·
+  mirror (resources via gh-proxy.com): <https://alt.delphia.de5.net/all-apps-proxy.json>.
+  In SideStore/AltStore, add the URL under Sources; per-app sources live at
+  `https://alt.delphia.de5.net/apps/<AppName>/apps.json` (mirror:
+  `apps-proxy.json`).
+- **SideStore** — [GitHub repo](https://github.com/SideStore/SideStore) ·
+  [installation guide](https://docs.sidestore.io/docs/installation/prerequisites) ·
+  [adding app sources](https://docs.sidestore.io/docs/advanced/app-sources) ·
+  [full docs](https://docs.sidestore.io/docs/intro)
+- **LiveContainer** — [GitHub repo](https://github.com/LiveContainer/LiveContainer) ·
+  [installation & usage docs](https://livecontainer.github.io/docs/installation) ·
+  [docs site](https://livecontainer.github.io/)
+
 ## Request an App
 
 Have an app in mind? [Open an issue](https://github.com/WTFGEDelphia/AltGallery/issues/new) with its name and a link to the GitHub repo (or an IPA / release URL) so I can review it.

@@ -26,6 +26,23 @@
 <p align="center">（点击上方图片添加包含全部应用的 AltGallery 源。单个应用的源位于 <code>apps</code> 文件夹。）</p>
 <p align="center">无法访问 <code>github.com</code>？请改用 <a href="https://altdirect.app/?url=https://alt.delphia.de5.net/all-apps-proxy.json" target="_blank">gh-proxy 镜像</a>——所有资源均经由 gh-proxy.com 访问。</p>
 
+## 使用指南
+
+快速跳转：
+
+- **添加本源** — 直链：<https://alt.delphia.de5.net/all-apps.json> ·
+  镜像（资源走 gh-proxy.com）：<https://alt.delphia.de5.net/all-apps-proxy.json>。
+  在 SideStore/AltStore 的「源」里添加该地址即可；单 App 源在
+  `https://alt.delphia.de5.net/apps/<AppName>/apps.json`（镜像为
+  `apps-proxy.json`）。
+- **SideStore** — [GitHub 仓库](https://github.com/SideStore/SideStore) ·
+  [安装指南](https://docs.sidestore.io/docs/installation/prerequisites) ·
+  [添加应用源](https://docs.sidestore.io/docs/advanced/app-sources) ·
+  [完整文档](https://docs.sidestore.io/docs/intro)
+- **LiveContainer** — [GitHub 仓库](https://github.com/LiveContainer/LiveContainer) ·
+  [安装与使用文档](https://livecontainer.github.io/docs/installation) ·
+  [文档站](https://livecontainer.github.io/)
+
 ## 请求添加应用
 
 没找到想要的应用？[提交 issue](https://github.com/WTFGEDelphia/AltGallery/issues/new)，并附上应用名称及其 GitHub 仓库链接（或 IPA / Release URL），以便我评估。
