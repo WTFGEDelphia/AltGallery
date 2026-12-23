@@ -206,6 +206,9 @@ A native Hacker News reader for iPhone and iPad — with fast feed browsing, thr
 ### <img src="apps/GlobalRefresh/icon.webp" alt="GlobalRefresh icon" width="24" align="top"> <a href="https://github.com/Yoroin/GlobalRefresh-PiP">GlobalRefresh</a>
 基于 iOS 画中画的悬浮窗高刷辅助工具——后台保活与完全隐藏，适配 iOS 15–27。
 
+### <img src="apps/Gopeed/icon.webp" alt="Gopeed icon" width="24" align="top"> <a href="https://github.com/gopeedlab/gopeed">Gopeed</a>
+支持 HTTP、BitTorrent、磁力链接、HLS、FTP、ed2k 的下载管理器 — 基于 Golang 和 Flutter 的高速现代下载工具。
+
 ### <img src="apps/GuoDuo/icon.webp" alt="GuoDuo icon" width="24" align="top"> <a href="https://github.com/81199000/GuoDuo">GuoDuo</a>
 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad — 开源免费，支持 iOS 18.4 及以上，安装包为未签名 IPA。
 

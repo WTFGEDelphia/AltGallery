@@ -1,0 +1,17 @@
+# render_news.py config: uv run tools/render_news.py --out apps/Gopeed
+# Colors left unset are auto-derived: tint from config.toml, background as
+# a light shade of the icon's dominant color.
+
+name = "Gopeed"
+tagline = "高速下载管理器"
+
+[colors]
+# BEGIN GENERATED DEFAULT COLORS (render_news.py)
+# tint = "#5DC76D"  # NEW UPDATE badge + top-left glow (default: [app] tint_color)
+# tint_alt = "#5DC76D"  # bottom-right glow (default: [source] tint_color)
+# background = "#D6EBD9"  # gradient base (derived from the icon's dominant color)
+# bg_mid = "#E7F3E9"  # gradient mid stop (derived from background)
+# bg_dark = "#BBDEC0"  # gradient end stop (derived from background)
+# text_color = "#111111"  # app name (auto white/black)
+# tagline_color = "#51BD61"  # tagline text (derived from background)
+# END GENERATED DEFAULT COLORS

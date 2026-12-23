@@ -1,0 +1,37 @@
+# altgen config for the Gopeed AltStore source.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "gopeedlab/gopeed"
+
+[source]
+name = "Gopeed"
+subtitle = "Gopeed AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for Gopeed"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Gopeed/icon.webp"
+website = "https://github.com/gopeedlab/gopeed"
+tint_color = "#5DC76D"
+
+[app]
+name = "Gopeed"
+bundle_identifier = "com.gopeed.gopeed"
+category = "utilities"
+developer_name = "gopeedlab"
+subtitle = "支持 HTTP、BitTorrent、磁力链接、HLS、FTP、ed2k 的下载管理器"
+description = "Gopeed 是一款高速、现代的下载管理器，支持 HTTP、BitTorrent、磁力链接、HLS(m3u8)、FTP 和 ed2k 协议，基于 Golang 和 Flutter 开发，跨平台运行。"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Gopeed/icon.webp"
+tint_color = "#5DC76D"
+min_os_version = "14.0"
+
+[versions]
+include_prereleases = false
+# Releases also ship Android/desktop packages; only the iOS IPA matches.
+asset_pattern = "-ios\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Gopeed/images/news.webp"
+
+[output]
+path = "apps.json"
