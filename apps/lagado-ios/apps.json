@@ -22,12 +22,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.27",
-          "buildVersion": "42",
-          "date": "2026-12-24T04:54:57Z",
-          "localizedDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复「文件」中部分 `.legadobackup` 备份变灰无法选择的问题。选错文件时提示重新选择，合并前仍需校验和预览。\n- 自动备份可选 WebDAV 或 iCloud Drive 文件夹。支持在备份和恢复时分别选择是否带上阅读排版、页眉页脚、配色和自定义背景；修复 iCloud 未下载占位文件被遗漏或覆盖单本进度、自动文件夹无法更换，以及日间外观恢复到夜间设备残留夜间状态的问题。\n- 修复回翻跨章时闪出章首、快速连续跨章翻页偶发错位及预览正文重新断行的问题。连续翻页最高加速到两倍，停顿或换方向后恢复常速。\n- 书架「更多」新增「显示未读章节数」，适用于宫格、列表和紧凑列表，并修复部分书籍章节数未回填及跨源同名书加入无提示的问题。\n- 修复听书暂停后切换段落导致休眠定时冻结、插图小说误判漫画模式、目录变更后划线丢失、有声书未跳过独立字幕章节，以及书源 Cookie 持久化、规则回退与模板解析、本地书容器路径恢复、RSS / TXT 目录规则、深链导入和 iOS 15 输入框/菜单兼容等问题。\n\n换机时可在备份和恢复页面分别勾选阅读外观。含外观的备份需要使用 0.1.27 或更高版本恢复。要通过 iCloud Drive 同步，请在各设备选择同一个 iCloud Drive 私人文件夹。选择「我的 iPhone」或「我的 iPad」只会保存在本机。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成核心与模拟器回归，尚未验证真机安装和 iCloud 多设备同步。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
-          "size": 32342148,
+          "version": "0.1.29",
+          "buildVersion": "44",
+          "date": "2026-12-25T07:40:15Z",
+          "localizedDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+          "size": 33499879,
           "minOSVersion": "15.0"
         }
       ]
@@ -36,14 +36,14 @@
   "news": [
     {
       "appID": "com.epiboly.legado",
-      "title": "小浣熊阅读 0.1.27 · 24 Dec 2026",
-      "identifier": "小浣熊阅读-release-v0.1.27",
-      "caption": "小浣熊阅读 0.1.27 is available.",
-      "date": "2026-12-24T04:54:57Z",
+      "title": "小浣熊阅读 0.1.29 · 25 Dec 2026",
+      "identifier": "小浣熊阅读-release-v0.1.29",
+      "caption": "小浣熊阅读 0.1.29 is available.",
+      "date": "2026-12-25T07:40:15Z",
       "tintColor": "#315C50",
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/lagado-ios/images/news.webp",
       "notify": true,
-      "url": "https://github.com/Aminark/legado-ios/releases/tag/v0.1.27"
+      "url": "https://github.com/Aminark/legado-ios/releases/tag/v0.1.29"
     }
   ]
 }
