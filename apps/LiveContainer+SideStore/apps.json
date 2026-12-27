@@ -22,11 +22,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.8.16",
-          "date": "2026-12-18T16:09:00Z",
-          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "version": "3.8.17",
+          "date": "2026-12-27T09:32:00Z",
+          "localizedDescription": "**Commit:** [253799adc4e728aa5fa12920177de5d5b3d9cfdb](https://github.com/LiveContainer/LiveContainer/commit/253799adc4e728aa5fa12920177de5d5b3d9cfdb)\n**Message:** allow managing add-ons in non primary lc\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52088224297/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22029601,
+          "size": 22038697,
           "minOSVersion": "15.0"
         }
       ]
@@ -35,10 +35,10 @@
   "news": [
     {
       "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer+SideStore 3.8.16 · 18 Dec 2026",
+      "title": "LiveContainer+SideStore 3.8.17 · 27 Dec 2026",
       "identifier": "LiveContainer+SideStore-release-nightly",
-      "caption": "LiveContainer+SideStore 3.8.16 is available.",
-      "date": "2026-12-18T16:09:00Z",
+      "caption": "LiveContainer+SideStore 3.8.17 is available.",
+      "date": "2026-12-27T09:32:00Z",
       "tintColor": "#0784FC",
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/master/apps/LiveContainer+SideStore/images/news.webp",
       "notify": true,
