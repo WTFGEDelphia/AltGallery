@@ -42,6 +42,7 @@ Quick links:
 - **LiveContainer** — [GitHub repo](https://github.com/LiveContainer/LiveContainer) ·
   [installation & usage docs](https://livecontainer.github.io/docs/installation) ·
   [docs site](https://livecontainer.github.io/)
+  - Tip: if an app cannot import local files/folders (e.g. LX Music Mobile adding a local library), long-press the app in LiveContainer → Settings → enable "Fix File Picker & Local Notification", then re-enter the app.
 
 ## Request an App
 

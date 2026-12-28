@@ -42,6 +42,7 @@
 - **LiveContainer** — [GitHub 仓库](https://github.com/LiveContainer/LiveContainer) ·
   [安装与使用文档](https://livecontainer.github.io/docs/installation) ·
   [文档站](https://livecontainer.github.io/)
+  - 提示：若 App 内无法导入本地文件/文件夹（如洛雪音乐添加本地曲库），在 LiveContainer 内长按该 App → 设置 → 打开「Fix File Picker & Local Notification」，重新进入即可。
 
 ## 请求添加应用
 
