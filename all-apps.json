@@ -2208,11 +2208,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.26",
-          "date": "2026-12-31T15:16:14Z",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.26-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.26-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 远距离大字模式、遥控器网页登录、红果预约提醒与抖音合集（Android TV）** TV「设置 → 通用与播放 → 外观」新增「观看距离（标准 / 远距离）」与独立「界面字号（100% / 125% / 150%）」，1080p 海报网格自动 6 列转 4 列并支持两行/聚焦展三行片名，完全不影响视频画幅与字幕/弹幕字号（#1941）；网页登录、平台验证与漫源登录窗口统一支持遥控器按返回切到底部「关闭 / 完成登录」并保留输入进度（#1940）；TV 端红果短剧详情页与列表支持遥控器直接预约待上线剧集/新一季并在上线时弹窗提醒直达播放（#1942）；TV 端抖音刷到合集视频长按 OK 面板新增「合集列表」选集连播（#1927）。\n- **本机 T3 透明宿主支持免伴侣扫码弹窗（Android TV & 手机）** 在本机 T3 引擎进程 `:tvbox_dex` 内新增按需拉起的透明 `SpiderActivity` 宿主，不配桌面伴侣时夸克等网盘 T3 片源也能直接在电视与手机上弹出扫码框和 WebView 登录窗（#1943、#1875）。\n- **平板横屏左右分栏、全屏歌词、MyLive 平台分类与抖音/红果修复（Android & iOS）** Android 平板横屏（≥700dp）播放 B 站等长视频自动启用「左视频 + 右简介/选集/评论」左右分栏，与 iPadOS 保持一致（#1937）；音频插件带歌词轨（VTT/SRT/LRC）时在 TV 与手机/平板横屏展示居中高亮同步滚动歌词（#1918）；MyLive 聚合直播顶部改为「关注 + 各平台」并接入 7 大平台真实分类分区（#1934）。修复安卓手机抖音推荐流从第 2 条起单击暂停不显示居中暂停图标（#1933）、刷过直播间后文案与按键一直消失（#1930）、红果追剧多季未合并为单张卡片（#1920）、临近片尾剩 3 秒返回重播（#1921）以及移动端 YouTube 评论总数停在 20（#1863）。同步升级内置插件 `kanju 0.1.1`、`webdav 0.1.5`、`xhs 0.2.16` 及斗鱼多端口弹幕（#1938）、虎牙官方签名（#1919）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.26-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
-          "size": 23202543,
+          "version": "0.4.27",
+          "date": "2027-01-01T17:52:11Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.27-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.0 / 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.27-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **双端「我的」个人中心体系、红果个人中心与 iOS 离线下载归组管理（Android & iOS）** 手机底栏「我的」现自动跟随当前浏览平台切换，**iOS（含 iPad 侧栏）** 同步从零补齐全新「我的」底栏入口（#2009）；抖音「我的」支持点击获赞弹层、关注与粉丝列表（关注中正在直播的主播自动置顶标红直达直播间）并新增「观看历史」（#1986）；新增 **红果短剧「我的」个人中心**，补齐历史 / 收藏 / 追更 / 预约 / 出品方五大分栏、看完筛选、列表搜索与多选删历史（#1987）。**iOS 离线下载** 支持按剧归组、跳过失败集本地连播与多选批量删除/取消/重试/导出（感谢 @dowevip，PR #2000）。\n- **抖音双端全方位补齐：评论点赞、连麦主播跳转、相对日期、单视频循环与同音乐增强（Android & iOS）** 接通抖音、TikTok 与 YouTube（网页登录）评论点赞并在不支持的站点隐藏红心（同时修复 iOS 短视频评论点赞未发请求，#2017）；多人连麦直播间在各副主播窗口右下角标出名字并支持点击直达对方直播间（#1973）；短视频发布时间改为小红书同款自然日相对时间并补全 App 推荐流 IP 属地（#1966）；作者主页补齐简介 `@账户` 点击跳转与性别·年龄/地区/学校/认证标签（#1977、#1979）；新增「单视频循环」（#1974）与「暂停时显示居中播放图标」开关（#1960）；抖音「同音乐作品」新增热门/最新切换、无时间限制页内搜索与滑到底自动出同类型推荐，**iOS** 同步补齐整页（#2019）。修复抖音直播断流几秒误报中断降档及原画/超清同亮（#1959）、刷到直播间误显评论按钮（#1969）、从作者页返回刷视频重加载（#1975）、切后台丢作者作品列表（#1976）、iOS 抖音连播不生效与分享好友排队延迟（#1962）以及 Instagram 内置网页登录验证框跳登录页（#1983）。\n- **红果双端交互、桌面快捷方式、蓝牙耳机按键与 B 站/搜索/MyLive 双端对齐（Android & iOS）** 红果短剧拆出独立的「红果短剧自动连播下一集」开关（#2027），刷剧页新增「看完整 · 共 N 集」直达详情（#2031），竖屏控制栏上方显示当前时间与电量（#2034），修复暂停态点击屏幕中央三角无法恢复播放（#2030）。**桌面快捷方式**：Android 支持为各内置平台及插件一键添加手机桌面直达图标，iOS 支持长按图标直达最近 4 个平台并可复制 `mydouyin://` 深链配合快捷指令（#1998）。双端前台视频、直播与听书全部接入蓝牙耳机暂停/播放按键（#1999）；「设置 → 平台与账号」新增「搜索默认范围（全局 / 当前平台）」（#2026），从其他 Tab 切回搜索自动清空且从结果返回保持原位置（#1954），新增隐藏 B 站首页顶部推荐/继续观看与全平台搜索热搜开关（#1956）；B 站直播间显示主播名与房间号、可进 UP 主页、只分享地址并新增每秒刷新的「直播信息」（#1944）；MyLive 手机端双列展示并支持直接取消关注未开播主播（#1958）。\n- **Android TV 老电视全面兼容：Android 5.0 (API 21)、央视纯 Go 解密、Amlogic 硬解与编码信息（Android TV）** 老电视版（legacy）`minSdk` 与 Go/FFmpeg 原生库降至 **Android 5.0 (API 21)**，并为老酷开桌面提供真实 `.MainActivity` 启动入口（#2018）；在老 WebView（Chrome < 66，如斐讯 N1 等 64 位盒子）上为央视加密直播接入纯 Go `moejs` 探测 + `wazero` 兜底解密（感谢 @joshuawm，PR #2037）；修复海尔 Android 5.1 Amlogic 硬解正常出帧却被 `isSizeSupported` 误杀切软解（#2023）；TV 播放器加载与暂停时实时显示分辨率与音视频编码信息（#2025）；修复伴侣在线时网盘 MKV 空 200+Content-Range 报错及本机 T3 / 伴侣路由串线（#2003）；TV 端红果详情页进播改走竖屏预缓冲播放器（#1989）、影视死站不再困住遥控器焦点且搜索支持片名首字母（#1988）、抖音扫码等待延长至 75 秒（#1994）；Android 图片代理新增 AIA 补全证书链（感谢 @yinshaoqian，PR #1955）。同步内置 `kanju 0.1.3`（#1949、#1951）、PandaTV 搜索与 19+ / SOOP & Twitch 账号关注同步（#2005、#2014）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.27-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.27/mydouyin-ios-0.4.27-unsigned.ipa",
+          "size": 23492164,
           "minOSVersion": "17.0"
         }
       ]
@@ -2425,11 +2425,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.2.22",
-          "date": "2026-12-30T12:13:23Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
-          "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-iOS-1.2.22-unsigned.ipa",
-          "size": 4151205,
+          "version": "1.2.23",
+          "date": "2027-01-01T22:54:30Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.24 / Android 1.2.23 / iOS 1.2.23 / TV 1.2.17）\n\n### 搜索与筛选\n\n- **直接搜索片名**　输入片名后，联想列表首行就能发起完整搜索。联想还在加载或加载失败时也可以直接提交。清空最近搜索前会先请你确认。\n- **区分同名作品**　搜索结果标出年份和类型。选中「电影」或「剧集」再进入详情，返回时会保留原来的分类。\n- **频道与直播**　手机打开频道时，选中的地区和年份会自动移到可见位置。桌面小窗口为已选条件和展开按钮留出空间，清除筛选时保留排序。退出直播搜索后可以回到原分组。\n\n### 收藏与观看历史\n\n- **直接管理收藏**　在「我的」里进入「管理收藏」，可以连续取消收藏，误删后点「撤销」恢复原来的排列位置。部分影片信息加载失败时，可以单独重试或选择「全部重试」。\n- **保护观看记录**　本地数据文件丢失但仍有备份时，会提示恢复。手机和平板读取超时后可以重试。修复部分影片已经看完，返回首页后仍出现在「继续观看」里的问题。\n\n### 播放与 Android TV\n\n- **查找播放线路**　同名作品优先核对年份、类型和分部，支持「第二部」与「第2部」等写法。当前线路缺集时，会继续查找其他可用版本。\n- **静音与切集**　修复刚打开播放器时第一次按 M 可能无效、静音后立即切集时下一集可能短暂出声的问题。快速切换自动连播、跳过片头和默认弹幕时，界面会及时显示最后一次选择。\n- **电视遥控器**　在收藏卡片上长按确认键或按菜单键，可以确认取消收藏。较长的播放线路名称优先保留首尾，方便区分同一来源的不同线路。\n\n### 应用内更新\n\n- **按平台展示更新简要**　升级后，后续更新窗口最多显示三条当前平台的变化，每条一行。电视上可以直接查看，手机小屏横放时说明和下载操作并排显示。完整内容可通过「查看发布页」打开。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.24-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.24-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.24-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.24-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.24-linux-amd64.deb` | `sudo apt install ./Panda-1.2.24-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.23.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.23-unsigned.ipa` | 通用真机 IPA，构建号 38，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.17.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/53208235911) 已通过本次变更涉及的检查。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/53209401925) 涵盖桌面五种安装包、Android 与 TV 签名、通用 IPA 和签名更新清单。\n- 本地通过 733 项单元测试、86 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 425 项单元测试，两个工程均通过 Release Lint 和打包检查。\n- [合并前回归](https://github.com/7788dev/PandaTv/actions/runs/53205389026) 通过 64 项 Windows 桌面测试、294 项移动端 Chromium 与 WebKit 测试（另有 32 项按平台跳过）。旧版 WebKit 启动和布局检查通过，iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端操作与截图对照](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2026-12-31-client-walkthrough.md) · [搜索、频道与性能记录](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2027-01-01-panda-polish.md)\n\n**完整提交对比** [v1.2.23…v1.2.24](https://github.com/7788dev/PandaTv/compare/v1.2.23...v1.2.24)\n\n<!-- panda-summary:{\"desktop\":\"同名影片标出年份和类型\\n连续取消收藏后可原位撤销\\n频道筛选保留已选条件\",\"android\":\"搜索联想加载时也能直接搜索\\n切换剧集时保留静音设置\\n退出直播搜索后恢复原分组\",\"tv\":\"同名剧集优先匹配对应版本\\n播放线路名称更容易辨认\\n长按收藏条目可取消收藏\",\"ios\":\"同名影片标出年份和类型\\n返回搜索结果时保留分类\\n连续取消收藏后可原位撤销\"} -->",
+          "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.24/Panda-iOS-1.2.23-unsigned.ipa",
+          "size": 4161290,
           "minOSVersion": "15.0"
         }
       ]
@@ -2475,11 +2475,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.8.32",
-          "date": "2026-12-19T12:08:32Z",
-          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\r\n- METHOD 3：[Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat](https://t.me/+7EyAiARvtENkMTU1)",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
-          "size": 22241531,
+          "version": "1.8.33",
+          "date": "2027-01-01T22:01:41Z",
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\r\n- METHOD 3：[Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat](https://t.me/+7EyAiARvtENkMTU1)",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.33/pikapika-v1.8.33-ios_nosign-flutter_3.38.4.ipa",
+          "size": 32928676,
           "minOSVersion": "13.0"
         }
       ]
@@ -3201,11 +3201,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.5.1",
-          "date": "2026-12-30T22:47:47Z",
-          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
-          "size": 9595357,
+          "version": "1.5.2",
+          "date": "2027-01-01T15:01:21Z",
+          "localizedDescription": "## 我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n## 阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 [IamNewHands](https://github.com/IamNewHands) 提交的 [#102](https://github.com/infinityf4p/TiebaPure-iOS/pull/102) 和 [#103](https://github.com/infinityf4p/TiebaPure-iOS/pull/103)，也感谢 [#104](https://github.com/infinityf4p/TiebaPure-iOS/issues/104) 和 [#105](https://github.com/infinityf4p/TiebaPure-iOS/issues/105) 的反馈。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.2-unsigned.ipa** 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 `3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2`。\n\n[全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.1...v1.5.2)",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "size": 9727719,
           "minOSVersion": "16.4"
         }
       ]
@@ -3643,6 +3643,15 @@
       "tintColor": "#2563EB",
       "versions": [
         {
+          "version": "1.8.73",
+          "buildVersion": "112",
+          "date": "2027-01-01T18:39:51Z",
+          "localizedDescription": "映匣 Yingxia 1.8.73 更新。",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
+          "size": 211861763,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.72",
           "buildVersion": "111",
           "date": "2026-12-31T18:08:13Z",
@@ -3808,6 +3817,61 @@
     }
   ],
   "news": [
+    {
+      "appID": "app.panda.ios",
+      "title": "PandaTv 1.2.23 · 01 Jan 2027",
+      "identifier": "PandaTv-release-v1.2.24",
+      "caption": "PandaTv 1.2.23 is available.",
+      "date": "2027-01-01T22:54:30Z",
+      "tintColor": "#7AD4A1",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PandaTv/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.24"
+    },
+    {
+      "appID": "opensource.pikapika",
+      "title": "Pikapika 1.8.33 · 01 Jan 2027",
+      "identifier": "Pikapika-release-v1.8.33",
+      "caption": "Pikapika 1.8.33 is available.",
+      "date": "2027-01-01T22:01:41Z",
+      "tintColor": "#F080A0",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Pikapika/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/ComicSparks/pikapika/releases/tag/v1.8.33"
+    },
+    {
+      "title": "映匣 Yingxia 1.8.73 · 2027-01-01",
+      "identifier": "yingxia-1.8.73",
+      "caption": "映匣 Yingxia 1.8.73 已发布，点击查看官网。",
+      "date": "2027-01-01T18:39:51Z",
+      "tintColor": "#2563EB",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/images/news.webp",
+      "url": "https://yingxia.getmegaportal.com/",
+      "appID": "com.jo32.yingxia.ios",
+      "notify": true
+    },
+    {
+      "appID": "dev.margbug.mydouyin.ios",
+      "title": "MyDouyin 0.4.27 · 01 Jan 2027",
+      "identifier": "MyDouyin-release-mobile-v0.4.27",
+      "caption": "MyDouyin 0.4.27 is available.",
+      "date": "2027-01-01T17:52:11Z",
+      "tintColor": "#25F4EE",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/MyDouyin/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.27"
+    },
+    {
+      "appID": "dev.infinityf4p.tiebapure",
+      "title": "TiebaPure 1.5.2 · 01 Jan 2027",
+      "identifier": "TiebaPure-release-v1.5.2",
+      "caption": "TiebaPure 1.5.2 is available.",
+      "date": "2027-01-01T15:01:21Z",
+      "tintColor": "#34383C",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TiebaPure/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2"
+    },
     {
       "appID": "com.linkpass.kazumi",
       "title": "Kazumi-Swift 3.2.4 · 01 Jan 2027",
@@ -4007,17 +4071,6 @@
       "url": "https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.22.0"
     },
     {
-      "appID": "dev.margbug.mydouyin.ios",
-      "title": "MyDouyin 0.4.26 · 31 Dec 2026",
-      "identifier": "MyDouyin-release-mobile-v0.4.26",
-      "caption": "MyDouyin 0.4.26 is available.",
-      "date": "2026-12-31T15:16:14Z",
-      "tintColor": "#25F4EE",
-      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/MyDouyin/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.26"
-    },
-    {
       "appID": "com.nuvio.media",
       "title": "Nuvio 1.1.0 · 31 Dec 2026",
       "identifier": "Nuvio-release-1.1.0",
@@ -4084,17 +4137,6 @@
       "url": "https://github.com/KaiC5504/BiliFast/releases/tag/v1.7.0-1"
     },
     {
-      "appID": "dev.infinityf4p.tiebapure",
-      "title": "TiebaPure 1.5.1 · 30 Dec 2026",
-      "identifier": "TiebaPure-release-v1.5.1",
-      "caption": "TiebaPure 1.5.1 is available.",
-      "date": "2026-12-30T22:47:47Z",
-      "tintColor": "#34383C",
-      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TiebaPure/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1"
-    },
-    {
       "title": "映匣 Yingxia 1.8.71 · 2026-12-30",
       "identifier": "yingxia-1.8.71",
       "caption": "映匣 Yingxia 1.8.71 已发布，点击查看官网。",
@@ -4137,17 +4179,6 @@
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PixAP/images/news.webp",
       "notify": true,
       "url": "https://github.com/Duke486/PixAP/releases/tag/v3.0.4"
-    },
-    {
-      "appID": "app.panda.ios",
-      "title": "PandaTv 1.2.22 · 30 Dec 2026",
-      "identifier": "PandaTv-release-v1.2.23",
-      "caption": "PandaTv 1.2.22 is available.",
-      "date": "2026-12-30T12:13:23Z",
-      "tintColor": "#7AD4A1",
-      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PandaTv/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.23"
     },
     {
       "appID": "com.hghubx.app",
@@ -4808,17 +4839,6 @@
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/AniCh/images/news.webp",
       "notify": true,
       "url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.32"
-    },
-    {
-      "appID": "opensource.pikapika",
-      "title": "Pikapika 1.8.32 · 19 Dec 2026",
-      "identifier": "Pikapika-release-v1.8.32",
-      "caption": "Pikapika 1.8.32 is available.",
-      "date": "2026-12-19T12:08:32Z",
-      "tintColor": "#F080A0",
-      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Pikapika/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/ComicSparks/pikapika/releases/tag/v1.8.32"
     },
     {
       "appID": "dev.huichen.atlas",

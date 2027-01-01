@@ -11,6 +11,15 @@
       "tintColor": "#2563EB",
       "versions": [
         {
+          "version": "1.8.73",
+          "buildVersion": "112",
+          "date": "2027-01-01T18:39:51Z",
+          "localizedDescription": "映匣 Yingxia 1.8.73 更新。",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.73/Yingxia-1.8.73-ios.ipa",
+          "size": 211861763,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.72",
           "buildVersion": "111",
           "date": "2026-12-31T18:08:13Z",
@@ -134,6 +143,17 @@
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/icon.webp",
   "name": "Yingxia",
   "news": [
+    {
+      "title": "映匣 Yingxia 1.8.73 · 2027-01-01",
+      "identifier": "yingxia-1.8.73",
+      "caption": "映匣 Yingxia 1.8.73 已发布，点击查看官网。",
+      "date": "2027-01-01T18:39:51Z",
+      "tintColor": "#2563EB",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Yingxia/images/news.webp",
+      "url": "https://yingxia.getmegaportal.com/",
+      "appID": "com.jo32.yingxia.ios",
+      "notify": true
+    },
     {
       "title": "映匣 Yingxia 1.8.72 · 2026-12-31",
       "identifier": "yingxia-1.8.72",

@@ -23,11 +23,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.2.22",
-          "date": "2026-12-30T12:13:23Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-iOS-1.2.22-unsigned.ipa",
-          "size": 4151205,
+          "version": "1.2.23",
+          "date": "2027-01-01T22:54:30Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.24 / Android 1.2.23 / iOS 1.2.23 / TV 1.2.17）\n\n### 搜索与筛选\n\n- **直接搜索片名**　输入片名后，联想列表首行就能发起完整搜索。联想还在加载或加载失败时也可以直接提交。清空最近搜索前会先请你确认。\n- **区分同名作品**　搜索结果标出年份和类型。选中「电影」或「剧集」再进入详情，返回时会保留原来的分类。\n- **频道与直播**　手机打开频道时，选中的地区和年份会自动移到可见位置。桌面小窗口为已选条件和展开按钮留出空间，清除筛选时保留排序。退出直播搜索后可以回到原分组。\n\n### 收藏与观看历史\n\n- **直接管理收藏**　在「我的」里进入「管理收藏」，可以连续取消收藏，误删后点「撤销」恢复原来的排列位置。部分影片信息加载失败时，可以单独重试或选择「全部重试」。\n- **保护观看记录**　本地数据文件丢失但仍有备份时，会提示恢复。手机和平板读取超时后可以重试。修复部分影片已经看完，返回首页后仍出现在「继续观看」里的问题。\n\n### 播放与 Android TV\n\n- **查找播放线路**　同名作品优先核对年份、类型和分部，支持「第二部」与「第2部」等写法。当前线路缺集时，会继续查找其他可用版本。\n- **静音与切集**　修复刚打开播放器时第一次按 M 可能无效、静音后立即切集时下一集可能短暂出声的问题。快速切换自动连播、跳过片头和默认弹幕时，界面会及时显示最后一次选择。\n- **电视遥控器**　在收藏卡片上长按确认键或按菜单键，可以确认取消收藏。较长的播放线路名称优先保留首尾，方便区分同一来源的不同线路。\n\n### 应用内更新\n\n- **按平台展示更新简要**　升级后，后续更新窗口最多显示三条当前平台的变化，每条一行。电视上可以直接查看，手机小屏横放时说明和下载操作并排显示。完整内容可通过「查看发布页」打开。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.24-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.24-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.24-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.24-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.24-linux-amd64.deb` | `sudo apt install ./Panda-1.2.24-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.23.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.23-unsigned.ipa` | 通用真机 IPA，构建号 38，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.17.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/53208235911) 已通过本次变更涉及的检查。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/53209401925) 涵盖桌面五种安装包、Android 与 TV 签名、通用 IPA 和签名更新清单。\n- 本地通过 733 项单元测试、86 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 425 项单元测试，两个工程均通过 Release Lint 和打包检查。\n- [合并前回归](https://github.com/7788dev/PandaTv/actions/runs/53205389026) 通过 64 项 Windows 桌面测试、294 项移动端 Chromium 与 WebKit 测试（另有 32 项按平台跳过）。旧版 WebKit 启动和布局检查通过，iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端操作与截图对照](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2026-12-31-client-walkthrough.md) · [搜索、频道与性能记录](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2027-01-01-panda-polish.md)\n\n**完整提交对比** [v1.2.23…v1.2.24](https://github.com/7788dev/PandaTv/compare/v1.2.23...v1.2.24)\n\n<!-- panda-summary:{\"desktop\":\"同名影片标出年份和类型\\n连续取消收藏后可原位撤销\\n频道筛选保留已选条件\",\"android\":\"搜索联想加载时也能直接搜索\\n切换剧集时保留静音设置\\n退出直播搜索后恢复原分组\",\"tv\":\"同名剧集优先匹配对应版本\\n播放线路名称更容易辨认\\n长按收藏条目可取消收藏\",\"ios\":\"同名影片标出年份和类型\\n返回搜索结果时保留分类\\n连续取消收藏后可原位撤销\"} -->",
+          "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.24/Panda-iOS-1.2.23-unsigned.ipa",
+          "size": 4161290,
           "minOSVersion": "15.0"
         }
       ]
@@ -36,14 +36,14 @@
   "news": [
     {
       "appID": "app.panda.ios",
-      "title": "PandaTv 1.2.22 · 30 Dec 2026",
-      "identifier": "PandaTv-release-v1.2.23",
-      "caption": "PandaTv 1.2.22 is available.",
-      "date": "2026-12-30T12:13:23Z",
+      "title": "PandaTv 1.2.23 · 01 Jan 2027",
+      "identifier": "PandaTv-release-v1.2.24",
+      "caption": "PandaTv 1.2.23 is available.",
+      "date": "2027-01-01T22:54:30Z",
       "tintColor": "#7AD4A1",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PandaTv/images/news.webp",
       "notify": true,
-      "url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.23"
+      "url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.24"
     }
   ]
 }
