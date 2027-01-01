@@ -20,6 +20,12 @@ developer_name = "7788dev"
 subtitle = "支持 TVBox 路由的跨平台视频客户端"
 description = "跨平台视频客户端，支持自定义 TVBox 路由、直播弹幕、网盘挂载与局域网扫码推送，收藏与历史记录保存在本地。"
 icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/icon.webp"
+screenshots = [
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/images/mobile-home-5b7a5bc120.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/images/mobile-detail-179721a503.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/images/mobile-channel-374c0db94b.webp",
+  "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/images/live-normal-phone.webp",
+]
 tint_color = "#7AD4A1"
 min_os_version = "15.0"
 
