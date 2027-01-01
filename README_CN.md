@@ -365,6 +365,9 @@ Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、�
 ### <img src="apps/Orchard/icon.webp" alt="Orchard icon" width="24" align="top"> <a href="https://github.com/MakrSas/orchard-ios">Orchard</a>
 在 iPhone 应用里运行 Apple Silicon macOS Ventura——通过 Apple 自有链路启动真实 arm64 客户机，经由 Metal 绘制。
 
+### <img src="apps/PandaTv/icon.webp" alt="PandaTv icon" width="24" align="top"> <a href="https://github.com/7788dev/PandaTv">PandaTv</a>
+支持 TVBox 路由的跨平台视频客户端 — 直播弹幕、网盘挂载与局域网扫码推送，支持 iOS 15 及以上。
+
 ### <img src="apps/Pikapika/icon.webp" alt="Pikapika icon" width="24" align="top"> <a href="https://github.com/ComicSparks/pikapika">Pikapika</a>
 适用于 iOS 等多平台的无广告哔咔漫画客户端 — 支持跨平台浏览、下载哔咔漫画，并在设备间导入和导出下载内容。
 
@@ -457,6 +460,9 @@ iOS 端本地应用签名与安装工具 — Feather 分支，附带插件管理
 
 ### <img src="apps/Suwayomi-Tsumiru/icon.webp" alt="Tsumiru icon" width="24" align="top"> <a href="https://github.com/Suwayomi/Suwayomi-Tsumiru">Tsumiru</a>
 面向 Suwayomi-Server 的原生漫画与条漫阅读器——离线下载、设备端目录与重构的连续滚动阅读器。
+
+### <img src="apps/TVBox-tvs/icon.webp" alt="TVBox-tvs icon" width="24" align="top"> <a href="https://github.com/yuluoos/TVBox-tvs">TVBox-tvs</a>
+TVBox 类空壳聚合播放器 — 支持羊壳（PeekPro）订阅与 M3U/TXT/JSON 直播源，支持 iOS 15 及以上。
 
 ### <img src="apps/TwinDesk/icon.webp" alt="TwinDesk icon" width="24" align="top"> <a href="https://github.com/InukaAsith/TwinDesk">TwinDesk</a>
 把 iPhone 与你的电脑合为一台工作台——共享屏幕、文件、剪贴板、通知与摄像头，一套鼠标键盘通用，支持 Wi-Fi、USB 与蓝牙连接。

@@ -365,6 +365,9 @@ iPhone client for Orca, the agent development environment — chat with agents, 
 ### <img src="apps/Orchard/icon.webp" alt="Orchard icon" width="24" align="top"> <a href="https://github.com/MakrSas/orchard-ios">Orchard</a>
 Apple Silicon macOS Ventura running inside an iPhone app — a real arm64 guest booted through Apple's own chain, drawn through Metal.
 
+### <img src="apps/PandaTv/icon.webp" alt="PandaTv icon" width="24" align="top"> <a href="https://github.com/7788dev/PandaTv">PandaTv</a>
+支持 TVBox 路由的跨平台视频客户端 — 直播弹幕、网盘挂载与局域网扫码推送，支持 iOS 15 及以上。
+
 ### <img src="apps/Pikapika/icon.webp" alt="Pikapika icon" width="24" align="top"> <a href="https://github.com/ComicSparks/pikapika">Pikapika</a>
 Ad-free Bika manga client for iOS and other platforms — browse, download and transfer comics across Windows, macOS, Linux, Android and iOS.
 
@@ -457,6 +460,9 @@ Turn your private Telegram storage into a cloud drive — browse, search, previe
 
 ### <img src="apps/Suwayomi-Tsumiru/icon.webp" alt="Tsumiru icon" width="24" align="top"> <a href="https://github.com/Suwayomi/Suwayomi-Tsumiru">Tsumiru</a>
 Native manga & manhwa reader for Suwayomi-Server — offline downloads with an on-device catalogue and a rebuilt continuous-scroll webtoon reader.
+
+### <img src="apps/TVBox-tvs/icon.webp" alt="TVBox-tvs icon" width="24" align="top"> <a href="https://github.com/yuluoos/TVBox-tvs">TVBox-tvs</a>
+TVBox 类空壳聚合播放器 — 支持羊壳（PeekPro）订阅与 M3U/TXT/JSON 直播源，支持 iOS 15 及以上。
 
 ### <img src="apps/TwinDesk/icon.webp" alt="TwinDesk icon" width="24" align="top"> <a href="https://github.com/InukaAsith/TwinDesk">TwinDesk</a>
 Your iPhone and your computers as one desk — screens, files, clipboard, notifications, camera and one mouse and keyboard, over Wi-Fi, USB or Bluetooth.

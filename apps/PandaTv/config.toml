@@ -1,0 +1,40 @@
+# altgen config for the PandaTv AltStore source.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "7788dev/PandaTv"
+
+[source]
+name = "PandaTv"
+subtitle = "PandaTv AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for PandaTv"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/icon.webp"
+website = "https://github.com/7788dev/PandaTv"
+tint_color = "#7AD4A1"
+
+[app]
+name = "PandaTv"
+bundle_identifier = "app.panda.ios"
+category = "entertainment"
+developer_name = "7788dev"
+subtitle = "支持 TVBox 路由的跨平台视频客户端"
+description = "跨平台视频客户端，支持自定义 TVBox 路由、直播弹幕、网盘挂载与局域网扫码推送，收藏与历史记录保存在本地。"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/icon.webp"
+tint_color = "#7AD4A1"
+min_os_version = "15.0"
+
+[versions]
+include_prereleases = false
+# The tag runs one patch ahead of the IPA (tag v1.2.23 ships IPA 1.2.22);
+# the asset filename carries the IPA's real version.
+version_source = "filename"
+version_pattern = "Panda-iOS-(\\d+\\.\\d+(?:\\.\\d+)?)-unsigned\\.ipa$"
+asset_pattern = "Panda-iOS-.*-unsigned\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PandaTv/images/news.webp"
+
+[output]
+path = "apps.json"

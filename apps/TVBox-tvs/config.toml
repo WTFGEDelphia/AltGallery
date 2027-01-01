@@ -1,0 +1,39 @@
+# altgen config for the TVBox-tvs AltStore source.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "yuluoos/TVBox-tvs"
+
+[source]
+name = "TVBox-tvs"
+subtitle = "TVBox-tvs AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for TVBox-tvs"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TVBox-tvs/icon.webp"
+website = "https://github.com/yuluoos/TVBox-tvs"
+tint_color = "#2E3540"
+
+[app]
+name = "TVBox-tvs"
+# As shipped in the IPA (verified from Info.plist); upstream uses the
+# Flutter placeholder identifier.
+bundle_identifier = "com.example.tvs"
+category = "entertainment"
+developer_name = "yuluoos"
+subtitle = "TVBox 类空壳聚合播放器"
+description = "TVBox 类空壳聚合播放器，Flutter 跨平台，支持羊壳（PeekPro）订阅与 M3U/TXT/JSON 直播源，无内置内容。"
+icon_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TVBox-tvs/icon.webp"
+tint_color = "#2E3540"
+min_os_version = "15.0"
+
+[versions]
+include_prereleases = false
+version_pattern = "^v?(\\d+\\.\\d+(?:\\.\\d+)?)"
+asset_pattern = "tvs-selfsign-.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TVBox-tvs/images/news.webp"
+
+[output]
+path = "apps.json"

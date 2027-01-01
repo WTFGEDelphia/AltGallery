@@ -1,0 +1,18 @@
+# render_news.py config: uv run tools/render_news.py --out apps/TVBox-tvs
+# Monochrome icon with no brand color: neutral grey scale pinned.
+
+name = "TVBox-tvs"
+tagline = "TVBox 空壳播放器"
+
+[colors]
+tint = "#2E3540"
+tint_alt = "#2E3540"
+# BEGIN GENERATED DEFAULT COLORS (render_news.py)
+# tint = "#2E3540"  # NEW UPDATE badge + top-left glow (default: [app] tint_color)
+# tint_alt = "#2E3540"  # bottom-right glow (default: [source] tint_color)
+# background = "#D6E2EB"  # gradient base (derived from the icon's dominant color)
+# bg_mid = "#E7EEF3"  # gradient mid stop (derived from background)
+# bg_dark = "#BBCFDE"  # gradient end stop (derived from background)
+# text_color = "#111111"  # app name (auto white/black)
+# tagline_color = "#518FBD"  # tagline text (derived from background)
+# END GENERATED DEFAULT COLORS
