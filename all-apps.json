@@ -300,11 +300,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "4.3.0",
-          "date": "2026-12-24T20:23:04Z",
-          "localizedDescription": "### Features\n\n- Put the **Holiday** extras on one page under Settings → Appearance → Theme Manager → **Reborn Themes** → Holiday, with a **Holiday Theme** switch for all of them and a **Snowfall** slider for how much snow falls (#1936: @icpryde)\n  - The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off\n  - **Subreddit List Icons** replaces the Holiday choice in Feed Shortcuts → Icon Style, and your holiday settings carry over\n- Add six more options to the **Holiday** page, all off by default: holiday art on the **Post Action Buttons**, a **Crystal Loader** snowflake for loading spinners, **Candy Cane Threads**, a **Peppermint Jump Button**, **Holly Flairs**, and **Lights & Ornaments** on the Subreddits list (#1941: @IllIIllIllIllII)\n- Show **Apollo in your iPhone's language**, or in another one you pick under Settings → Apollo Reborn → **Language**: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde)\n  - Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one\n  - Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation\n- Play **YouTube** videos right in the post: Settings → General → Open in App → **YouTube** is now a choice of Off, YouTube App, Classic Player or **Play in Post**, and yours stays as it was until you change it (#1965: @icpryde)\n  - The video moves to the top of the page when you open the comments, and to the Picture in Picture card when you scroll past it there with In-App PiP on\n  - **Open in YouTube**, on the post, the card and in the fullscreen player's menu, carries on from the same second\n- Open the **Picture in Picture** card from any feed video with **In-App PiP** on: hold the video and pick Picture in Picture, or tap the PiP button in the fullscreen player, which now also shows with autoplay on and in compact feeds (#1927: @cachrisman, @icpryde)\n  - The card keeps playing while you scroll and open other posts, and goes back into its own post when you scroll to it\n  - Settings → General → Picture-in-Picture gets **Return Video to Post**, **When Another Video Gets Sound** and **Unmute When Opened**\n  - With **Enable PiP When Leaving App** on, **YouTube** videos can play in the system's PiP window too\n- Add **Anime Lookup** under Settings → Apollo Reborn → Anime Lookup, off by default: **Look Up Anime** in a post's ••• menu finds the series the post is about, so you can add it to your AniList, MyAnimeList or Kitsu list or open it there (#1939: @icpryde)\n  - Links to a series on AniList, MyAnimeList, Kitsu or AniDB open the same sheet, whichever of the trackers your list is on. Looking a series up needs no account\n- Keep **subreddits** in **Floating Tabs**: pick Keep in Floating Tab in a feed's ••• menu, for Popular, All, Moderator Posts and multireddits too, and it comes back at the same spot and sort. Up to 8 tabs instead of 5 (#1959: @icpryde)\n  - Match threads in football club subreddits show both teams' crests, split on a diagonal in the clubs' colors\n  - **Show Outside Apollo**, off by default, lists your tabs in the Dynamic Island and on the Lock Screen while you're in another app (iOS 17 and a build with extensions)\n- Press and hold **•••**, **Sort** and the other menu buttons in the navigation bar, or the **feed title**, and slide to an option before letting go, the way iOS menus work, instead of the menu opening only once you lift your finger (#1921: @icpryde)\n  - Works on Liquid Glass, with both subreddit switcher styles. With Collapse Navigation Actions on, a tap on ••• still expands the buttons and a hold opens its menu\n- Add a **Search Bars** setting under Settings → Apollo Reborn → Interface → Display & Navigation on Liquid Glass: keep the search field under feed titles and Find in Comments in threads (**On**), hide them until you pull down (**Hidden**), or turn them **Off** (#1899: @IllIIllIllIllII, @Dragooon)\n  - With Off, ••• → Find in Comments still opens a search bar for that one search, and Settings' own search field hides like Hidden instead\n- Add **Customize Editor Toolbar** under Settings → Apollo Reborn → Interface: put the buttons above the keyboard in any order and hide the ones you never use (#1952: @icpryde)\n  - With Liquid Glass off, choose which buttons sit in the row and which go in the ••• menu\n- Translate your own comment or post title before posting, with a **Translate** button above the keyboard and **Translate To…** in the title's edit menu (iOS 16 and later); turn it off or pick the engine under Settings → General → Translation → Composer (#1949: @icpryde)\n- Cap the **iPhone Duo** side rail's Back button and its trophy and ••• pill with **Snow on Tab Bar** too; the caps follow the buttons through presses, menus and folds (#1905: @IllIIllIllIllII)\n\n### Fixes\n\n- Fix a crash when **tapping a comment** to collapse it, which could happen with the same post open twice (#1964: @icpryde)\n- Attach photos in the **comment composer** again, instead of \"Error Uploading Album … Reddit did not provide upload fields\", on API-key and API-Key-Free accounts (#1934: @EricKirschenmann, @icpryde)\n- Show the GIF in a **comment** you just posted right away, instead of only its caption until a pull to refresh (#1938: @icpryde)\n- Look up **deleted comments** only in the posts you ask for: the setting is now Off or On, and On adds Show Deleted Comments to a post's ••• menu. Always Show is gone, and anyone using it moves to On (#1955: @icpryde)\n  - When the archive behind it is down, Apollo says so. With Tap to Show on, one tap opens a hidden comment instead of two, and reopening a post no longer leaves blank rows\n- Keep a **spoiler** you've revealed showing in Share as Image, the hold preview and Select Text, instead of it coming back as a SPOILER pill there (#1890: @Thetromboneman1)\n- Stop the **feed** freezing for a moment each time more posts load, a freeze that grew the further you scrolled and could make a tap to stop the feed land late (#1926: @icpryde)\n- Smooth out jerky **scrolling** with Profile Picture Tab Icon on: the tab's picture was redrawn for every new author that scrolled by (#1957: @icpryde)\n- Stop the picture **freezing** for a second or two at the start of a video on very fast connections (#1963: @icpryde)\n- Keep a **video** playing after you scrub it when the controls appear mid-slide, instead of it staying paused (#1954: @icpryde)\n- Bring back **Download Video…** in the hold menu of feed videos and the video at the top of a post, between Save Video and Share (#1917: @Thetromboneman1)\n- Play **streamain** goal clips from r/soccer in the feed again, and add streamff.top (#1968: @icpryde)\n- Stop the feed showing through for a moment while a **YouTube** video opens in the classic player, and mark a post read when its X link opens through Nitter or in another app (#1965: @icpryde)\n- Unmute the video in **Gallery View**'s viewer and in the **iPhone Duo**'s post column with a **volume button**, as the feed and the fullscreen viewer already do (#1932: @icpryde)\n- Leave subreddits on your **Filtered Subreddits** list out of **For You**, as on All Posts and Popular, and move on to the next page when a whole page is filtered (#1924: @icpryde)\n- Keep the **subreddits you moderate** when Reddit fails to answer one of the requests for them after a launch or sign-in, instead of the Moderator section, Moderator Posts and mod tools disappearing until a refresh (#1928: @icpryde)\n- Show the lock from the first frame when you come back to Apollo the first time after turning on **Lock with Face ID & Passcode**, instead of the feed showing for a moment (#1931: @icpryde)\n- Spread **NSFW posts** through r/all with **All+** on, instead of an occasional run of dozens in a row when one post on a page ranked far below the rest (#1933: @icpryde)\n- Suggest subreddits in the **Search** tab when a whole word goes in at once, as with a paste or dictation, instead of only the ones Apollo already knew (#1923: @icpryde)\n- Animate opening and closing a **multireddit** in the Subreddits list again: the arrow flips and its subreddits slide in and out instead of popping (#1914: @icpryde, @ayelvs)\n- Keep the **favorite star** on the right in the Subreddits list when Hide Bars on Scroll hides the bars with Liquid Glass off, instead of one landing on top of a subreddit's name (#1909: @icpryde)\n- Dim read post titles in every **Theme Gallery** theme, so you can tell read posts from unread ones; in 65 of the 100 theme modes they looked almost the same (#1900: @icpryde)\n- Clear the blue dots on new **app icons** once you've opened their pack, and stop iOS's \"You have changed the icon\" message after every update on some sideloaded installs (#1948: @icpryde)\n- Wrap long limit titles in **Settings** clear of their value on narrow screens or with larger text, and close the keyboard on a tap outside the field (#1940: @icpryde, @AcornElf)\n- Forget a post's comment count when you remove it from **Recently Read** or clear the list, instead of the post still showing a \"+N\" new comments bubble in feeds and \"N New\" in its thread (#1945: @IllIIllIllIllII)\n- Pause **Snowfall** while the photo picker, the Files picker or the share sheet is open, so taps work in them again on a device, such as picking a photo, saving a backup or sending from Messages (#1902, #1915, #1944: @IllIIllIllIllII, @EricKirschenmann)\n  - It pauses over Gallery View too, and over a photo opened full screen from the iPhone Duo's Post & Comments\n- With **Use GraphQL (Beta)** on, show a subreddit's banner and its sharp icon, draw pictures and videos in post text and comments instead of \"[Unknown Image]\", and stop a subreddit you left or joined snapping back when you reopen it (#1929, #1937: @DeltAndy123)\n  - A \"more replies\" row that fails to load tries once more instead of staying put until a pull to refresh\n- Hide the tab bar on the first scroll down from the top with **Hide Bars on Scroll** set to Left or Right, instead of it staying up after you go Back (#1920: @IllIIllIllIllII)\n- Stop comments and post text flashing on the **Mac** when Apollo's window gains or loses focus (#1956: @icpryde)\n- Stop blocked analytics from keeping Apollo running after you leave it, and from slowly using more memory while it's open (#1962: @icpryde)\n- Keep your place in a thread's comments when you fold or unfold the **iPhone Duo**, instead of the first fold jumping to the top of the thread and later unfolds moving it a few lines (#1925: @icpryde)\n- Keep your place in the feed on the folded **iPhone Duo** when you leave Apollo and come back, instead of it landing a few posts higher or lower each time (#1942: @Tokahiro)\n- Bring the tab names back when **Icon-Only Tab Bar** is turned off on the **iPhone Duo** after the side rail has shown, even while the bar is minimized (#1919: @IllIIllIllIllII)\n- Keep **Back**'s glass bubble in the **iPhone Duo**'s side rail after a menu or a scroll with Collapse Navigation Actions on (#1918: @IllIIllIllIllII)\n- Center the **loading spinners** in the list on the folded **iPhone Duo**, Chat's \"Opening Messages\" included, instead of them sitting too close to the side rail (#1943: @IllIIllIllIllII)\n- Show the whole word **Multireddit** under a multireddit's name in the title on the **iPhone Duo**, instead of \"Multire…\" (#1973: @icpryde)\n- Fix **Icon-Only Tab Bar** on the iPad with Liquid Glass off or on iPadOS 18: the icons are whole and evenly spaced, and turning it off brings the tab names back (#1922: @icpryde)",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
-          "size": 138390526,
+          "version": "4.3.1",
+          "date": "2027-01-01T05:39:28Z",
+          "localizedDescription": "### Features\n\n- Give each **saved category** a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde)\n  - A saved item's ••• and hold menus have **Categories** to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list\n  - With All Items showing, the Saved page names each item's category\n- Add three **app icons**: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII)\n\n### Fixes\n\n- Fix **Pixel Pals** crashing Apollo, or losing the ball, when you fed your pet or started a game while another game was still going (#2001: @icpryde)\n- Fix a crash while a **picture** was loading and there wasn't enough memory to draw its blurry preview (#2001: @icpryde)\n- Open links written as **app://** on their web page, instead of a tap doing nothing and Open in Safari crashing Apollo (#1981: @EricKirschenmann)\n- Go straight to YouTube when it won't play a video in the post, such as an age-restricted one, with **YouTube** set to Play in Post, instead of stopping at an error in the classic player first (#1980: @icpryde)\n- Keep a **message thread** open on the same message when you fold, unfold or turn the **iPhone Duo**, along with what you're typing, instead of closing the phone taking you back to Boxes (#2003: @icpryde)\n  - On any iPhone with Liquid Glass off, tapping the message box no longer leaves the conversation blank until you scroll\n- Stop the picture covering a post's **NSFW** or **Spoiler** tag when its flair is longer than its title, and stop cutting those flairs short (#1986: @icpryde)\n- Keep the **search bar** when you come back from a subreddit's search results with Subreddit Headers on and Liquid Glass, instead of it going away while the list was still filtered, and clear the search with one tap of its ⊗ (#1988: @icpryde)\n  - On an open **iPhone Duo** in landscape, searching a subreddit no longer leaves a blank gap under the search bar\n- Keep the text centered while you type a subreddit's name in the **feed title** on Liquid Glass, instead of it jumping to the right once there's nothing left to suggest (#1987: @icpryde)",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "size": 142642683,
           "minOSVersion": "15.0"
         }
       ]
@@ -2409,6 +2409,26 @@
       ]
     },
     {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "支持 TVBox 路由的跨平台视频客户端",
+      "localizedDescription": "跨平台视频客户端，支持自定义 TVBox 路由、直播弹幕、网盘挂载与局域网扫码推送，收藏与历史记录保存在本地。",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PandaTv/icon.webp",
+      "tintColor": "#7AD4A1",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.2.22",
+          "date": "2026-12-30T12:13:23Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
+          "downloadURL": "https://github.com/7788dev/PandaTv/releases/download/v1.2.23/Panda-iOS-1.2.22-unsigned.ipa",
+          "size": 4151205,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photos Backup",
       "bundleIdentifier": "com.g8row.photosbackup",
       "developerName": "g8row",
@@ -3209,6 +3229,26 @@
       ]
     },
     {
+      "name": "TVBox-tvs",
+      "bundleIdentifier": "com.example.tvs",
+      "developerName": "yuluoos",
+      "subtitle": "TVBox 类空壳聚合播放器",
+      "localizedDescription": "TVBox 类空壳聚合播放器，Flutter 跨平台，支持羊壳（PeekPro）订阅与 M3U/TXT/JSON 直播源，无内置内容。",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TVBox-tvs/icon.webp",
+      "tintColor": "#2E3540",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-26T18:28:05Z",
+          "localizedDescription": "- 直播会记住每个频道上次播放成功的线路。再次打开时优先使用这条线路，若播放失败，会从第一条线路开始依次尝试。\n- 修复部分 Android TV 和电视盒子播放直播或点播时，视频画面被界面遮挡的问题。\n- 修复退出直播全屏后，频道预览偶尔黑屏的问题。\n- 修复手机端直播频道列表底部被悬浮导航栏遮挡的问题，最后几个频道也能完整显示。\n- **Android 升级须知**　官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。\n\n## 下载\n\nGitHub 下载慢时可尝试第三方加速；速度因地区和运营商而异，失败可切换线路。下载后请核对 SHA-256。\n\n| 平台 | 文件 / 下载线路 | SHA-256 |\n| --- | --- | --- |\n| Android / Android TV（多数设备） | [tvs-1.3.0-arm64-v8a.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) | `de2caf6a6bb6067922ec94df1f8cb62b7c68c55b7dfba9e7f6079e54335a1371` |\n| Android（32 位） | [tvs-1.3.0-armeabi-v7a.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) | `1afa7fdb52bdd368aa2c81ac7b1877b512e6c4c9bf0ac6dd5f8acf658a0d9f7d` |\n| Android（x86_64 模拟器 / 部分盒子） | [tvs-1.3.0-x86_64.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) | `561631eb03646cffe783ee829a612b3cb34231961a293e62e97e8085bc942a5e` |\n| iOS / iPadOS（自签名） | [tvs-selfsign-1.3.0.ipa（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) | `d11fcebbaad64d53807cffb39c12a32953442c396efaa71bb871718d657ec8e0` |\n| macOS（Apple Silicon） | [tvs-1.3.0-arm64.dmg（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) | `d0a1603eec16a8ea4b60ba28dd0fc2dc9e6e25fc404ff51c5b120bd42e4d1116` |\n| macOS（Intel） | [tvs-1.3.0-x86_64.dmg（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) | `907f7b75e824aeaee1176069b662cb6495ff063b4d50c16727c173e1c9c5390c` |",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa",
+          "size": 35723153,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TwinDesk",
       "bundleIdentifier": "com.twindesk.ios",
       "developerName": "Inuka Asith",
@@ -3763,6 +3803,17 @@
   ],
   "news": [
     {
+      "appID": "com.christianselig.Apollo",
+      "title": "Apollo for Reddit 4.3.1 · 01 Jan 2027",
+      "identifier": "Apollo for Reddit-release-v1.15.11_4.3.1",
+      "caption": "Apollo for Reddit 4.3.1 is available.",
+      "date": "2027-01-01T05:39:28Z",
+      "tintColor": "#6050F0",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.1"
+    },
+    {
       "appID": "com.kuschqin.madeira.steamui",
       "title": "iDeck 0.2.0 · 01 Jan 2027",
       "identifier": "iDeck-release-v0.2.0-beta.1",
@@ -4058,6 +4109,17 @@
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/BiliSail/images/news.webp",
       "notify": true,
       "url": "https://github.com/CKopoer/BiliSail/releases/tag/v1.3.5+0"
+    },
+    {
+      "appID": "app.panda.ios",
+      "title": "PandaTv 1.2.22 · 30 Dec 2026",
+      "identifier": "PandaTv-release-v1.2.23",
+      "caption": "PandaTv 1.2.22 is available.",
+      "date": "2026-12-30T12:13:23Z",
+      "tintColor": "#7AD4A1",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/PandaTv/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.23"
     },
     {
       "appID": "com.hghubx.app",
@@ -4368,6 +4430,17 @@
       "notify": true
     },
     {
+      "appID": "com.example.tvs",
+      "title": "TVBox-tvs 1.3.0 · 26 Dec 2026",
+      "identifier": "TVBox-tvs-release-v1.3.0",
+      "caption": "TVBox-tvs 1.3.0 is available.",
+      "date": "2026-12-26T18:28:05Z",
+      "tintColor": "#2E3540",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TVBox-tvs/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/yuluoos/TVBox-tvs/releases/tag/v1.3.0"
+    },
+    {
       "appID": "com.thm.orcaios",
       "title": "Orca 0.2.1 · 26 Dec 2026",
       "identifier": "Orca-release-v0.2.1",
@@ -4487,17 +4560,6 @@
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
       "notify": true,
       "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.8.0"
-    },
-    {
-      "appID": "com.christianselig.Apollo",
-      "title": "Apollo for Reddit 4.3.0 · 24 Dec 2026",
-      "identifier": "Apollo for Reddit-release-v1.15.11_4.3.0",
-      "caption": "Apollo for Reddit 4.3.0 is available.",
-      "date": "2026-12-24T20:23:04Z",
-      "tintColor": "#6050F0",
-      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Apollo-Reborn/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.0"
     },
     {
       "appID": "com.sngx.getipa",

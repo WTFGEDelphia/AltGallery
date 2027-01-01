@@ -1,0 +1,43 @@
+{
+  "name": "TVBox-tvs",
+  "subtitle": "TVBox-tvs AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for TVBox-tvs",
+  "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TVBox-tvs/icon.webp",
+  "website": "https://github.com/yuluoos/TVBox-tvs",
+  "tintColor": "#2E3540",
+  "apps": [
+    {
+      "name": "TVBox-tvs",
+      "bundleIdentifier": "com.example.tvs",
+      "developerName": "yuluoos",
+      "subtitle": "TVBox 类空壳聚合播放器",
+      "localizedDescription": "TVBox 类空壳聚合播放器，Flutter 跨平台，支持羊壳（PeekPro）订阅与 M3U/TXT/JSON 直播源，无内置内容。",
+      "iconURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TVBox-tvs/icon.webp",
+      "tintColor": "#2E3540",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-26T18:28:05Z",
+          "localizedDescription": "- 直播会记住每个频道上次播放成功的线路。再次打开时优先使用这条线路，若播放失败，会从第一条线路开始依次尝试。\n- 修复部分 Android TV 和电视盒子播放直播或点播时，视频画面被界面遮挡的问题。\n- 修复退出直播全屏后，频道预览偶尔黑屏的问题。\n- 修复手机端直播频道列表底部被悬浮导航栏遮挡的问题，最后几个频道也能完整显示。\n- **Android 升级须知**　官方 1.2.8 起使用同一签名，可覆盖安装并保留本地数据。1.2.7 及更早官方版本的签名密钥已丢失，升级前请先保存订阅地址和需要保留的信息，再卸载旧版、安装新版。卸载会清除本机订阅配置、播放记录和设置。\n\n## 下载\n\nGitHub 下载慢时可尝试第三方加速；速度因地区和运营商而异，失败可切换线路。下载后请核对 SHA-256。\n\n| 平台 | 文件 / 下载线路 | SHA-256 |\n| --- | --- | --- |\n| Android / Android TV（多数设备） | [tvs-1.3.0-arm64-v8a.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64-v8a.apk) | `de2caf6a6bb6067922ec94df1f8cb62b7c68c55b7dfba9e7f6079e54335a1371` |\n| Android（32 位） | [tvs-1.3.0-armeabi-v7a.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-armeabi-v7a.apk) | `1afa7fdb52bdd368aa2c81ac7b1877b512e6c4c9bf0ac6dd5f8acf658a0d9f7d` |\n| Android（x86_64 模拟器 / 部分盒子） | [tvs-1.3.0-x86_64.apk（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.apk) | `561631eb03646cffe783ee829a612b3cb34231961a293e62e97e8085bc942a5e` |\n| iOS / iPadOS（自签名） | [tvs-selfsign-1.3.0.ipa（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa) | `d11fcebbaad64d53807cffb39c12a32953442c396efaa71bb871718d657ec8e0` |\n| macOS（Apple Silicon） | [tvs-1.3.0-arm64.dmg（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-arm64.dmg) | `d0a1603eec16a8ea4b60ba28dd0fc2dc9e6e25fc404ff51c5b120bd42e4d1116` |\n| macOS（Intel） | [tvs-1.3.0-x86_64.dmg（GitHub）](https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) · [GHFast（第三方加速）](https://ghfast.top/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) · [GH-Proxy（第三方加速）](https://gh-proxy.org/https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-1.3.0-x86_64.dmg) | `907f7b75e824aeaee1176069b662cb6495ff063b4d50c16727c173e1c9c5390c` |",
+          "downloadURL": "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa",
+          "size": 35723153,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.example.tvs",
+      "title": "TVBox-tvs 1.3.0 · 26 Dec 2026",
+      "identifier": "TVBox-tvs-release-v1.3.0",
+      "caption": "TVBox-tvs 1.3.0 is available.",
+      "date": "2026-12-26T18:28:05Z",
+      "tintColor": "#2E3540",
+      "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/TVBox-tvs/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/yuluoos/TVBox-tvs/releases/tag/v1.3.0"
+    }
+  ]
+}
