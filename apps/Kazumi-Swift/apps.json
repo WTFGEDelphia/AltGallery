@@ -22,11 +22,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.2.4",
-          "date": "2027-01-01T12:35:37Z",
-          "localizedDescription": "### 新增\n\n- 新增宽屏 / iPhone 横屏双栏设置，支持设置分类搜索与液态玻璃前进/后退按钮；竖屏设置首页支持下拉搜索\n\n### 优化\n\n- 优化大屏及窗口缩放时的播放器画面实时适配，切换全屏不再重建画面\n- 更换弹幕相关图标，更贴近系统图标风格\n- 压暗 11 个系统主题色的明度与饱和度，深色模式下更沉稳耐看；Mac 端隐藏「上滑时缩小底部标签栏」开关\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
-          "size": 21189714,
+          "version": "3.2.5",
+          "date": "2027-01-02T09:13:31Z",
+          "localizedDescription": "- 修复首页「本季新番」只显示少量新番的问题，改用时间表同一份实时数据并同步刷新\n- 首页「本季新番」与「更多」列表改为从今天更新的番开始往后排，同一天内按评分排序，并对齐深夜档顺延规则\n- 优化本地 Xcode 构建时播放器全屏画面适配补丁的自动应用",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa",
+          "size": 21203163,
           "minOSVersion": "26.0"
         }
       ]
@@ -35,14 +35,14 @@
   "news": [
     {
       "appID": "com.linkpass.kazumi",
-      "title": "Kazumi-Swift 3.2.4 · 01 Jan 2027",
-      "identifier": "Kazumi-Swift-release-v3.2.4",
-      "caption": "Kazumi-Swift 3.2.4 is available.",
-      "date": "2027-01-01T12:35:37Z",
+      "title": "Kazumi-Swift 3.2.5 · 02 Jan 2027",
+      "identifier": "Kazumi-Swift-release-v3.2.5",
+      "caption": "Kazumi-Swift 3.2.5 is available.",
+      "date": "2027-01-02T09:13:31Z",
       "tintColor": "#45A992",
       "imageURL": "https://raw.githubusercontent.com/WTFGEDelphia/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/news.webp",
       "notify": true,
-      "url": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.2.4"
+      "url": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.2.5"
     }
   ]
 }
